@@ -7,6 +7,7 @@ authors:
   - family-names: "Ballard"
     given-names: "Violet F."
     affiliation: "San Francisco State University"
+    orcid: "https://orcid.org/0009-0007-9308-9591"
 abstract: >-
   Python package for studying the FCI and FCI-JCI causal discovery algorithms
   when feedback loops and selection bias occur together. It includes an exact
