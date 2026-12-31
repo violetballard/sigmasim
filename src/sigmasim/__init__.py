@@ -7,7 +7,7 @@ from .fci import fci
 from .check import check, true_adjacencies
 from .generate import random_graph
 
-__version__ = "0.1.0"
+__version__ = "1.0"
 from .sigma_mag import sigma_mag, m_separated, validate, missed_colliders
 from .draw import graph_dot, pag_dot
 from .generate import design_cells, supported
