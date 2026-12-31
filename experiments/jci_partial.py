@@ -6,7 +6,7 @@ JCI1's arrowhead for a set of system variables believed not to drive selection:
   half      - a random half of those (partial knowledge, still correct)
   one_wrong - the true set plus one selection ancestor (one mistaken belief)
   none      - no JCI1 arrowheads, JCI2 tails only
-Run from the repository root: python reference/jci_partial.py
+Run from the repository root: python experiments/jci_partial.py
 Writes results/jci_partial_summary.json.
 """
 import sys, json, collections

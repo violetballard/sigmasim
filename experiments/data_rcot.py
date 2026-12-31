@@ -1,6 +1,6 @@
 """Fisher-z vs RCoT on the same strongly nonlinear data (sin links, strong edges).
 
-Run from the repository root: python reference/data_rcot.py PART NPARTS
+Run from the repository root: python experiments/data_rcot.py PART NPARTS
 Writes results/rcot_partPART.jsonl.
 """
 import sys, json

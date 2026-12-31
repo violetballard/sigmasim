@@ -1,7 +1,7 @@
 """Figure 2: how often RCoT detects the sigma-only dependency, by loop length and link weight.
 
 Run from the repository root after reference loop probe results exist:
-    python reference/fig2_loop_gain.py
+    python experiments/fig2_loop_gain.py
 Reads results/loops_part*.jsonl, writes outputs/figures/fig2_loop_gain.png.
 """
 import glob, json

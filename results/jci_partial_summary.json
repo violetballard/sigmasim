@@ -1,0 +1,31 @@
+[
+ {
+  "belief": "true",
+  "graphs": 360,
+  "conflicts": 0,
+  "graphs_with_error": 0,
+  "sys_oriented": 2330
+ },
+ {
+  "belief": "none",
+  "graphs": 360,
+  "conflicts": 0,
+  "graphs_with_error": 0,
+  "sys_oriented": 2305
+ },
+ {
+  "belief": "half",
+  "graphs": 360,
+  "conflicts": 0,
+  "graphs_with_error": 0,
+  "sys_oriented": 2318
+ },
+ {
+  "belief": "one_wrong",
+  "graphs": 360,
+  "conflicts": 4,
+  "graphs_with_error": 312,
+  "sys_oriented": 3051,
+  "sys_wrong": 753
+ }
+]

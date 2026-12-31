@@ -2,7 +2,7 @@
 
 Repeats the direction runs of the assumption audit on exact answers (same seeds as
 assumption_audit.py) and compares each mark with the correct-background run of the same graph.
-Run from the repository root: python reference/assumption_trace.py
+Run from the repository root: python experiments/assumption_trace.py
 Writes results/assume_trace.json. Takes about two minutes.
 """
 import json, sys

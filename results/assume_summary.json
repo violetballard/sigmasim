@@ -1,0 +1,76 @@
+{
+ "oracle": [
+  {
+   "kind": "context_endogenous",
+   "runs": 880,
+   "damaged_pct": 22.8,
+   "added_wrong": 1001,
+   "marks_gained": 5930
+  },
+  {
+   "kind": "direction_reversed",
+   "runs": 587,
+   "damaged_pct": 100.0,
+   "added_wrong": 2101,
+   "marks_gained": 3585
+  },
+  {
+   "kind": "direction_right",
+   "runs": 587,
+   "damaged_pct": 0.0,
+   "added_wrong": 0,
+   "marks_gained": 684
+  },
+  {
+   "kind": "feedback_denied",
+   "runs": 880,
+   "damaged_pct": 100.0,
+   "added_wrong": 1100,
+   "marks_gained": 1824
+  },
+  {
+   "kind": "selection_wrong",
+   "runs": 800,
+   "damaged_pct": 82.6,
+   "added_wrong": 1757,
+   "marks_gained": 1571
+  }
+ ],
+ "data": [
+  {
+   "kind": "context_endogenous",
+   "runs": 220,
+   "damaged_pct": 7.7,
+   "added_wrong": -149,
+   "marks_gained": 221
+  },
+  {
+   "kind": "direction_reversed",
+   "runs": 104,
+   "damaged_pct": 100.0,
+   "added_wrong": 146,
+   "marks_gained": 214
+  },
+  {
+   "kind": "direction_right",
+   "runs": 104,
+   "damaged_pct": 1.9,
+   "added_wrong": 2,
+   "marks_gained": 133
+  },
+  {
+   "kind": "feedback_denied",
+   "runs": 220,
+   "damaged_pct": 17.3,
+   "added_wrong": -4,
+   "marks_gained": 28
+  },
+  {
+   "kind": "selection_wrong",
+   "runs": 200,
+   "damaged_pct": 4.5,
+   "added_wrong": 9,
+   "marks_gained": 13
+  }
+ ]
+}

@@ -3,7 +3,7 @@
 Figure 3: FCI-JCI variants under selection (a: exact answers, graphs with loops
 and selection; b: context marks on data, n = 10,000).
 Figure 4: wrong oriented marks on data by corner and sample size (RQ4 runs).
-Run from the repository root: python reference/fig3_fig4.py
+Run from the repository root: python experiments/fig3_fig4.py
 Reads results/jci_oracle_summary.json, results/jci_partial_summary.json,
 results/jci_pkg_part0.jsonl and results/finite_part*.jsonl.
 """

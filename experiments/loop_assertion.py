@@ -5,7 +5,7 @@ both ends, and FCI is run on exact answers with that assertion added. Two settin
   contexts  the audit's graphs (two contexts, selection-aware background)
   plain     the same generator with no contexts and no other background
 Each is run without the assertion (base) and with it (loop), and both again without rule R6 (*_no_r6).
-Run from the repository root: python reference/loop_assertion.py PART NPARTS
+Run from the repository root: python experiments/loop_assertion.py PART NPARTS
 Writes results/loop_assertion_partPART.jsonl, one line per run.
 """
 import importlib, json, sys

@@ -1,6 +1,6 @@
 """FCI-JCI in the package on data, with and without selection-aware background.
 
-Run from the repository root: python reference/jci_package.py PART NPARTS
+Run from the repository root: python experiments/jci_package.py PART NPARTS
 Uses the same graphs and seeds as the pcalg JCI run (results/jci_graphs.json is
 not needed; graphs are rebuilt from seeds). Writes results/jci_pkg_partPART.jsonl.
 """

@@ -1,6 +1,6 @@
 """FCI-JCI variants on exact (sigma-oracle) answers: which background marks stay true under selection.
 
-Run from the repository root: python reference/jci_oracle.py
+Run from the repository root: python experiments/jci_oracle.py
 Writes results/jci_oracle_summary.json (one row per corner and variant).
 """
 import sys, json, collections

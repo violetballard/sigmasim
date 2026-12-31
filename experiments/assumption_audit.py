@@ -1,6 +1,6 @@
 """The assumption audit (RQ6): one correct or one wrong assertion, on exact answers and on data.
 
-Run from the repository root: python reference/assumption_audit.py MODE PART NPARTS
+Run from the repository root: python experiments/assumption_audit.py MODE PART NPARTS
 MODE is "oracle" (exact sigma-separation answers) or "data" (tanh links,
 Fisher-z at alpha = 0.01, 10,000 rows). Writes results/assume_MODE_partPART.jsonl,
 one line per run, with "graph" tying each run to its baseline.

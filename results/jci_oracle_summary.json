@@ -1,0 +1,138 @@
+[
+ {
+  "corner": "loops + no selection",
+  "variant": "FCI",
+  "graphs": 80,
+  "conflicts": 0,
+  "sys_oriented": 1090
+ },
+ {
+  "corner": "loops + no selection",
+  "variant": "JCI12",
+  "graphs": 80,
+  "conflicts": 0,
+  "sys_oriented": 1271,
+  "ctx_oriented": 531
+ },
+ {
+  "corner": "loops + no selection",
+  "variant": "JCI123",
+  "graphs": 80,
+  "conflicts": 159,
+  "sys_oriented": 1271,
+  "ctx_oriented": 691,
+  "extra_adjacency": 80,
+  "ctx_wrong": 159
+ },
+ {
+  "corner": "loops + no selection",
+  "variant": "aware",
+  "graphs": 80,
+  "conflicts": 0,
+  "sys_oriented": 1271,
+  "ctx_oriented": 531
+ },
+ {
+  "corner": "loops + selection",
+  "variant": "FCI",
+  "graphs": 360,
+  "conflicts": 0,
+  "sys_oriented": 669
+ },
+ {
+  "corner": "loops + selection",
+  "variant": "JCI12",
+  "graphs": 360,
+  "conflicts": 1,
+  "sys_oriented": 5964,
+  "ctx_oriented": 3025,
+  "sys_wrong": 3724
+ },
+ {
+  "corner": "loops + selection",
+  "variant": "JCI123",
+  "graphs": 360,
+  "conflicts": 734,
+  "sys_oriented": 5964,
+  "ctx_oriented": 3745,
+  "sys_wrong": 3724,
+  "ctx_wrong": 1358,
+  "extra_adjacency": 159
+ },
+ {
+  "corner": "loops + selection",
+  "variant": "aware",
+  "graphs": 360,
+  "conflicts": 0,
+  "sys_oriented": 2330,
+  "ctx_oriented": 3027
+ },
+ {
+  "corner": "no loops + no selection",
+  "variant": "FCI",
+  "graphs": 20,
+  "conflicts": 0,
+  "sys_oriented": 178
+ },
+ {
+  "corner": "no loops + no selection",
+  "variant": "JCI12",
+  "graphs": 20,
+  "conflicts": 0,
+  "sys_oriented": 239,
+  "ctx_oriented": 40
+ },
+ {
+  "corner": "no loops + no selection",
+  "variant": "JCI123",
+  "graphs": 20,
+  "conflicts": 36,
+  "sys_oriented": 239,
+  "ctx_oriented": 80,
+  "ctx_wrong": 36,
+  "extra_adjacency": 20
+ },
+ {
+  "corner": "no loops + no selection",
+  "variant": "aware",
+  "graphs": 20,
+  "conflicts": 0,
+  "sys_oriented": 239,
+  "ctx_oriented": 40
+ },
+ {
+  "corner": "no loops + selection",
+  "variant": "FCI",
+  "graphs": 40,
+  "conflicts": 0,
+  "sys_oriented": 300
+ },
+ {
+  "corner": "no loops + selection",
+  "variant": "JCI12",
+  "graphs": 40,
+  "conflicts": 0,
+  "sys_oriented": 535,
+  "ctx_oriented": 109,
+  "sys_wrong": 156
+ },
+ {
+  "corner": "no loops + selection",
+  "variant": "JCI123",
+  "graphs": 40,
+  "conflicts": 87,
+  "sys_oriented": 535,
+  "ctx_oriented": 189,
+  "sys_wrong": 156,
+  "ctx_wrong": 121,
+  "extra_adjacency": 39
+ },
+ {
+  "corner": "no loops + selection",
+  "variant": "aware",
+  "graphs": 40,
+  "conflicts": 0,
+  "sys_oriented": 436,
+  "ctx_oriented": 109
+ }
+]

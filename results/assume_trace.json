@@ -1,0 +1,25 @@
+{
+ "graphs": 587,
+ "open_marks": 11487,
+ "open_marks_that_are_tails": 10670,
+ "direction_right": {
+  "asserted": {
+   "open to right": 648
+  },
+  "other": {
+   "open to right": 36
+  }
+ },
+ "direction_reversed": {
+  "asserted": {
+   "open to wrong": 648,
+   "right to wrong": 285
+  },
+  "other": {
+   "open to right": 1960,
+   "right to wrong": 152,
+   "open to wrong": 1016,
+   "right to open": 39
+  }
+ }
+}

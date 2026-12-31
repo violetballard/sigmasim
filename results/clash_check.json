@@ -1,0 +1,56 @@
+{
+ "oracle": {
+  "direction_right": {
+   "runs": 587,
+   "runs_with_extra_clashes": 0,
+   "extra_clashes": 0
+  },
+  "direction_reversed": {
+   "runs": 587,
+   "runs_with_extra_clashes": 525,
+   "extra_clashes": 780
+  },
+  "selection_wrong": {
+   "runs": 800,
+   "runs_with_extra_clashes": 31,
+   "extra_clashes": 40
+  },
+  "context_endogenous": {
+   "runs": 880,
+   "runs_with_extra_clashes": 77,
+   "extra_clashes": 140
+  },
+  "feedback_denied": {
+   "runs": 880,
+   "runs_with_extra_clashes": 35,
+   "extra_clashes": 53
+  }
+ },
+ "data": {
+  "direction_right": {
+   "runs": 104,
+   "runs_with_extra_clashes": 24,
+   "extra_clashes": 24
+  },
+  "direction_reversed": {
+   "runs": 104,
+   "runs_with_extra_clashes": 57,
+   "extra_clashes": 57
+  },
+  "selection_wrong": {
+   "runs": 200,
+   "runs_with_extra_clashes": 0,
+   "extra_clashes": 0
+  },
+  "context_endogenous": {
+   "runs": 220,
+   "runs_with_extra_clashes": 107,
+   "extra_clashes": 153
+  },
+  "feedback_denied": {
+   "runs": 220,
+   "runs_with_extra_clashes": 79,
+   "extra_clashes": 80
+  }
+ }
+}

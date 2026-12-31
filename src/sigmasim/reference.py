@@ -6,7 +6,7 @@ conditioned on), so pcalg or Tetrad can run FCI on exactly the same answers.
 ``compare`` then lines up their adjacency matrix with the package's PAG.
 
 Keys are ``"x,y|z1,z2"`` over observed positions 0..p-1, with x < y and z
-sorted, which is what ``reference/run_pcalg.R`` looks up.
+sorted, which is what ``experiments/run_pcalg.R`` looks up.
 """
 from __future__ import annotations
 

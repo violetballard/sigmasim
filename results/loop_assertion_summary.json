@@ -1,0 +1,54 @@
+{
+ "contexts": {
+  "base": {
+   "runs": 880,
+   "damaged": 0,
+   "wrong": 0,
+   "decided": 14833
+  },
+  "base_no_r6": {
+   "runs": 880,
+   "damaged": 0,
+   "wrong": 0,
+   "decided": 13360
+  },
+  "loop": {
+   "runs": 880,
+   "damaged": 3,
+   "wrong": 6,
+   "decided": 23804
+  },
+  "loop_no_r6": {
+   "runs": 880,
+   "damaged": 0,
+   "wrong": 0,
+   "decided": 15068
+  }
+ },
+ "plain": {
+  "base": {
+   "runs": 880,
+   "damaged": 0,
+   "wrong": 0,
+   "decided": 1587
+  },
+  "base_no_r6": {
+   "runs": 880,
+   "damaged": 0,
+   "wrong": 0,
+   "decided": 1431
+  },
+  "loop": {
+   "runs": 880,
+   "damaged": 86,
+   "wrong": 229,
+   "decided": 10113
+  },
+  "loop_no_r6": {
+   "runs": 880,
+   "damaged": 0,
+   "wrong": 0,
+   "decided": 3108
+  }
+ }
+}

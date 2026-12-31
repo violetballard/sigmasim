@@ -11,6 +11,14 @@ pip install -e ".[test]"
 pytest
 ```
 
+To run the notebooks and the figure scripts in `experiments/` as well:
+
+```
+pip install -e ".[test,notebooks]"
+```
+
+Notebook 04 also needs R with the `pcalg` and `jsonlite` packages.
+
 ## Modules
 
 | Module | What it holds |
@@ -27,8 +35,12 @@ pytest
 | `draw` | Graphviz DOT text for generating graphs, PAGs and sigma-MAGs |
 | `equivalence` | Brute-force Markov equivalence classes of small sigma-MAGs, with upper and lower bounds, for measuring FCI's completeness |
 | `reference` | Exports exact oracle answers for pcalg or Tetrad and compares their output with the package's |
-
-Still to come: `scm` (equilibrium data for the finite-sample version).
+| `scm` | Structural causal models with cycles, sampled at equilibrium (linear, tanh or sine links) |
+| `citests` | RCoT, a nonparametric conditional-independence test (Strobl, Zhang and Visweswaran, 2019) |
+| `finite` | FCI on simulated data with a statistical test, scored against the graph |
+| `loops` | How often a test detects the dependencies that only sigma-separation implies |
+| `jci` | Context variables and background marks for Joint Causal Inference (Mooij, Magliacane and Claassen, 2020) |
+| `assumptions` | Adds one correct or one wrong background assertion to FCI and scores the effect |
 
 One detail matters for anyone reusing `m_separated`: in a sigma-MAG an arrowhead may point into a node that also has an undirected edge, and a walk through a *-> b -- c (or a -- b <-* c) is blocked. Ordinary MAG m-separation leaves that walk open and gets cyclic graphs wrong.
 

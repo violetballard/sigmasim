@@ -1,12 +1,12 @@
-"""Figure 5: one true graph, and what FCI concludes under correct and wrong assumptions about it.
+"""Plain-arrow version of Figure 5, for talks and teaching: one true graph, and what FCI concludes under correct and wrong assumptions about it.
 
 FCI's output is drawn as ordinary cause and effect: an arrow where FCI says one variable affects the
 other, two arrows for a loop, and "?" where it cannot tell. The example has a loop and a context that
 the system feeds, and no selection, so every tail or arrowhead is a plain claim about cause.
 FCI gets exact sigma-separation answers, so every error comes from the assumption.
 Run from the repository root:
-    python reference/fig5_assumption_audit.py [OUTPUT.png]
-Writes outputs/figures/fig5_assumption_audit.png.
+    python experiments/fig5_plain_arrows.py [OUTPUT.png]
+Writes outputs/figures/fig5_plain_arrows.png.
 """
 import logging
 import sys
@@ -22,7 +22,7 @@ from sigmasim.graph import Graph
 from sigmasim.oracle import Oracle
 from sigmasim.pag import ARROW, CIRCLE, NONE, TAIL
 
-OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "outputs" / "figures" / "fig5_assumption_audit.png"
+OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "outputs" / "figures" / "fig5_plain_arrows.png"
 RIGHT, WRONG, OPEN, HALO = "#1B4F8A", "#C0392B", "#8A8A8A", "#FFE27A"
 W, H = 1.5, 0.62
 FUNDING, ACCESS, ENROLLED, MAKEUP, SCORES = range(5)
@@ -121,7 +121,7 @@ for i, ax in enumerate(axes.flat):
         for a, b in EDGES:
             arrow(ax, *ends_of(a, b, 0.22 if (b, a) in EDGES else 0), "black")
         ax.text(-0.75, top + 1.3, "The truth", fontsize=9, fontweight="bold", va="center")
-        ax.text(-0.75, top + 0.92, "A made-up example, the same for every panel.", fontsize=8, va="center")
+        ax.text(-0.75, top + 0.92, "An illustrative example, the same for every panel.", fontsize=8, va="center")
     elif i <= 4:
         title, text, bg, assumed = PANELS[i - 1]
         boxes(ax)

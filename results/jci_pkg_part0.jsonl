@@ -1,0 +1,960 @@
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 0, "variant": "FCI", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 0, "variant": "JCI123", "conflicts": 2, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 0, "variant": "aware", "conflicts": 2, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 1, "variant": "FCI", "conflicts": 0, "sys_oriented": 17, "sys_wrong": 5}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 1, "variant": "JCI123", "conflicts": 2, "sys_oriented": 17, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 1, "variant": "aware", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 2, "sys_wrong": 5}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 2, "variant": "FCI", "conflicts": 0, "sys_oriented": 10, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 2, "variant": "JCI123", "conflicts": 2, "sys_oriented": 10, "ctx_oriented": 4, "sys_wrong": 1, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 2, "variant": "aware", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 2, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 3, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 11, "missing_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 3, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 11, "ctx_wrong": 2, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 3, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 11, "missing_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 4, "variant": "FCI", "conflicts": 0, "sys_oriented": 7, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 4, "variant": "JCI123", "conflicts": 2, "sys_oriented": 15, "ctx_oriented": 4, "sys_wrong": 1, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 4, "variant": "aware", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 2, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 5, "variant": "FCI", "conflicts": 0, "sys_oriented": 6}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 5, "variant": "JCI123", "conflicts": 0, "sys_oriented": 6, "ctx_oriented": 4, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 5, "variant": "aware", "conflicts": 0, "sys_oriented": 6, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 6, "variant": "FCI", "conflicts": 0, "sys_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 6, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 6, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 7, "variant": "FCI", "conflicts": 0, "sys_oriented": 6, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 7, "variant": "JCI123", "conflicts": 0, "sys_oriented": 6, "ctx_oriented": 4, "sys_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 7, "variant": "aware", "conflicts": 0, "sys_oriented": 6, "ctx_oriented": 2, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 8, "variant": "FCI", "conflicts": 0, "sys_oriented": 4}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 8, "variant": "JCI123", "conflicts": 2, "sys_oriented": 6, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 8, "variant": "aware", "conflicts": 0, "sys_oriented": 6, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 9, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 9, "variant": "JCI123", "conflicts": 2, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 2, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 9, "variant": "aware", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 2, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 10, "variant": "FCI", "conflicts": 0}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 10, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 10, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 11, "variant": "FCI", "conflicts": 0, "sys_oriented": 19, "sys_wrong": 7}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 11, "variant": "JCI123", "conflicts": 2, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 11, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 2, "sys_wrong": 7}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 12, "variant": "FCI", "conflicts": 0, "sys_oriented": 8, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 12, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "sys_wrong": 1, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 12, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 13, "variant": "FCI", "conflicts": 0, "sys_oriented": 10, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 13, "variant": "JCI123", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 4, "sys_wrong": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 13, "variant": "aware", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 2, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 14, "variant": "FCI", "conflicts": 0, "sys_oriented": 5}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 14, "variant": "JCI123", "conflicts": 2, "sys_oriented": 7, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 14, "variant": "aware", "conflicts": 0, "sys_oriented": 7, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 15, "variant": "FCI", "conflicts": 0, "sys_oriented": 7, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 15, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "sys_wrong": 2, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 15, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 16, "variant": "FCI", "conflicts": 0, "sys_oriented": 16, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 16, "variant": "JCI123", "conflicts": 2, "sys_oriented": 16, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 16, "variant": "aware", "conflicts": 2, "sys_oriented": 16, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 17, "variant": "FCI", "conflicts": 0, "sys_oriented": 5, "ctx_oriented": 2, "ctx_wrong": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 17, "variant": "JCI123", "conflicts": 2, "sys_oriented": 5, "ctx_oriented": 5, "ctx_wrong": 1, "extra_adjacency": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 17, "variant": "aware", "conflicts": 2, "sys_oriented": 5, "ctx_oriented": 3, "ctx_wrong": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 18, "variant": "FCI", "conflicts": 0, "sys_oriented": 8}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 18, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 18, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 19, "variant": "FCI", "conflicts": 0, "sys_oriented": 3}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 19, "variant": "JCI123", "conflicts": 2, "sys_oriented": 10, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 19, "variant": "aware", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 20, "variant": "FCI", "conflicts": 0, "sys_oriented": 13, "sys_wrong": 6}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 20, "variant": "JCI123", "conflicts": 2, "sys_oriented": 13, "ctx_oriented": 4, "sys_wrong": 6, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 20, "variant": "aware", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 2, "sys_wrong": 6}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 21, "variant": "FCI", "conflicts": 0, "sys_oriented": 19, "sys_wrong": 10}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 21, "variant": "JCI123", "conflicts": 2, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 10, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 21, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 2, "sys_wrong": 10}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 22, "variant": "FCI", "conflicts": 0, "sys_oriented": 8, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 22, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "sys_wrong": 2, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 22, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 23, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "sys_wrong": 5}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 23, "variant": "JCI123", "conflicts": 2, "sys_oriented": 18, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 23, "variant": "aware", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 2, "sys_wrong": 5}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 24, "variant": "FCI", "conflicts": 0, "sys_oriented": 17, "sys_wrong": 3, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 24, "variant": "JCI123", "conflicts": 2, "sys_oriented": 17, "ctx_oriented": 4, "sys_wrong": 3, "ctx_wrong": 2, "extra_adjacency": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 24, "variant": "aware", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 2, "sys_wrong": 3, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 25, "variant": "FCI", "conflicts": 0, "sys_oriented": 15, "sys_wrong": 5}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 25, "variant": "JCI123", "conflicts": 2, "sys_oriented": 15, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 25, "variant": "aware", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 2, "sys_wrong": 5}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 26, "variant": "FCI", "conflicts": 0, "sys_oriented": 10, "sys_wrong": 4}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 26, "variant": "JCI123", "conflicts": 2, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 26, "variant": "aware", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 2, "sys_wrong": 4}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 27, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 7}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 27, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 27, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 7}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 28, "variant": "FCI", "conflicts": 0, "sys_oriented": 3, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 28, "variant": "JCI123", "conflicts": 2, "sys_oriented": 4, "ctx_oriented": 4, "sys_wrong": 1, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 28, "variant": "aware", "conflicts": 0, "sys_oriented": 4, "ctx_oriented": 2, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 29, "variant": "FCI", "conflicts": 0, "sys_oriented": 13, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 29, "variant": "JCI123", "conflicts": 2, "sys_oriented": 13, "ctx_oriented": 4, "sys_wrong": 1, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 29, "variant": "aware", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 2, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 30, "variant": "FCI", "conflicts": 0, "sys_oriented": 11, "ctx_oriented": 2, "sys_wrong": 4, "ctx_wrong": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 30, "variant": "JCI123", "conflicts": 3, "sys_oriented": 11, "ctx_oriented": 5, "sys_wrong": 4, "ctx_wrong": 2, "extra_adjacency": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 30, "variant": "aware", "conflicts": 2, "sys_oriented": 11, "ctx_oriented": 3, "sys_wrong": 4, "ctx_wrong": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 31, "variant": "FCI", "conflicts": 0, "sys_oriented": 15, "sys_wrong": 4}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 31, "variant": "JCI123", "conflicts": 2, "sys_oriented": 15, "ctx_oriented": 4, "sys_wrong": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 31, "variant": "aware", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 2, "sys_wrong": 4}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 32, "variant": "FCI", "conflicts": 0, "sys_oriented": 9, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 32, "variant": "JCI123", "conflicts": 2, "sys_oriented": 9, "ctx_oriented": 4, "sys_wrong": 1, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 32, "variant": "aware", "conflicts": 0, "sys_oriented": 9, "ctx_oriented": 2, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 33, "variant": "FCI", "conflicts": 0, "sys_oriented": 8}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 33, "variant": "JCI123", "conflicts": 2, "sys_oriented": 10, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 33, "variant": "aware", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 34, "variant": "FCI", "conflicts": 0, "sys_oriented": 11, "sys_wrong": 3}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 34, "variant": "JCI123", "conflicts": 2, "sys_oriented": 11, "ctx_oriented": 4, "sys_wrong": 3, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 34, "variant": "aware", "conflicts": 0, "sys_oriented": 11, "ctx_oriented": 2, "sys_wrong": 3}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 35, "variant": "FCI", "conflicts": 0, "sys_oriented": 9, "sys_wrong": 4}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 35, "variant": "JCI123", "conflicts": 2, "sys_oriented": 9, "ctx_oriented": 4, "sys_wrong": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 35, "variant": "aware", "conflicts": 0, "sys_oriented": 9, "ctx_oriented": 2, "sys_wrong": 4}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 36, "variant": "FCI", "conflicts": 0, "sys_oriented": 6, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 36, "variant": "JCI123", "conflicts": 2, "sys_oriented": 6, "ctx_oriented": 4, "sys_wrong": 1, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 36, "variant": "aware", "conflicts": 0, "sys_oriented": 6, "ctx_oriented": 2, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 37, "variant": "FCI", "conflicts": 0, "sys_oriented": 5, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 37, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "sys_wrong": 1, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 37, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 38, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "sys_wrong": 9}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 38, "variant": "JCI123", "conflicts": 2, "sys_oriented": 18, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 38, "variant": "aware", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 2, "sys_wrong": 9}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 39, "variant": "FCI", "conflicts": 0, "sys_oriented": 26, "sys_wrong": 9}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 39, "variant": "JCI123", "conflicts": 2, "sys_oriented": 26, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 2000, "k": 39, "variant": "aware", "conflicts": 0, "sys_oriented": 26, "ctx_oriented": 2, "sys_wrong": 9}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 0, "variant": "FCI", "conflicts": 0, "sys_oriented": 22, "ctx_oriented": 1, "sys_wrong": 11, "ctx_wrong": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 0, "variant": "JCI123", "conflicts": 2, "sys_oriented": 22, "ctx_oriented": 4, "sys_wrong": 10, "ctx_wrong": 2, "extra_adjacency": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 0, "variant": "aware", "conflicts": 0, "sys_oriented": 22, "ctx_oriented": 2, "sys_wrong": 10, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 1, "variant": "FCI", "conflicts": 0, "sys_oriented": 14}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 1, "variant": "JCI123", "conflicts": 2, "sys_oriented": 16, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 1, "variant": "aware", "conflicts": 0, "sys_oriented": 16, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 2, "variant": "FCI", "conflicts": 0, "sys_oriented": 8}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 2, "variant": "JCI123", "conflicts": 2, "sys_oriented": 10, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 2, "variant": "aware", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 3, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 11, "missing_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 3, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 11, "ctx_wrong": 2, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 3, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 11, "missing_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 4, "variant": "FCI", "conflicts": 0, "sys_oriented": 7, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 4, "variant": "JCI123", "conflicts": 2, "sys_oriented": 15, "ctx_oriented": 4, "sys_wrong": 1, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 4, "variant": "aware", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 2, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 5, "variant": "FCI", "conflicts": 0, "sys_oriented": 6}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 5, "variant": "JCI123", "conflicts": 0, "sys_oriented": 6, "ctx_oriented": 4, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 5, "variant": "aware", "conflicts": 0, "sys_oriented": 6, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 6, "variant": "FCI", "conflicts": 0, "sys_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 6, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 6, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 7, "variant": "FCI", "conflicts": 0, "sys_oriented": 10, "sys_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 7, "variant": "JCI123", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 4, "sys_wrong": 2, "extra_adjacency": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 7, "variant": "aware", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 2, "sys_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 8, "variant": "FCI", "conflicts": 0, "sys_oriented": 4}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 8, "variant": "JCI123", "conflicts": 2, "sys_oriented": 6, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 8, "variant": "aware", "conflicts": 0, "sys_oriented": 6, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 9, "variant": "FCI", "conflicts": 0, "sys_oriented": 15, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 9, "variant": "JCI123", "conflicts": 2, "sys_oriented": 15, "ctx_oriented": 4, "sys_wrong": 2, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 9, "variant": "aware", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 2, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 10, "variant": "FCI", "conflicts": 0}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 10, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 10, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 11, "variant": "FCI", "conflicts": 0, "sys_oriented": 17, "sys_wrong": 5}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 11, "variant": "JCI123", "conflicts": 2, "sys_oriented": 19, "ctx_oriented": 4, "ctx_wrong": 2, "sys_wrong": 5, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 11, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 2, "sys_wrong": 5}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 12, "variant": "FCI", "conflicts": 0, "sys_oriented": 11, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 12, "variant": "JCI123", "conflicts": 2, "sys_oriented": 11, "ctx_oriented": 4, "sys_wrong": 2, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 12, "variant": "aware", "conflicts": 0, "sys_oriented": 11, "ctx_oriented": 2, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 13, "variant": "FCI", "conflicts": 0, "sys_oriented": 10, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 13, "variant": "JCI123", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 4, "sys_wrong": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 13, "variant": "aware", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 2, "sys_wrong": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 14, "variant": "FCI", "conflicts": 0, "sys_oriented": 5}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 14, "variant": "JCI123", "conflicts": 2, "sys_oriented": 7, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 14, "variant": "aware", "conflicts": 0, "sys_oriented": 7, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 15, "variant": "FCI", "conflicts": 0, "sys_oriented": 7, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 15, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "sys_wrong": 2, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 15, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 16, "variant": "FCI", "conflicts": 0, "sys_oriented": 17, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 16, "variant": "JCI123", "conflicts": 2, "sys_oriented": 17, "ctx_oriented": 4, "ctx_wrong": 2, "sys_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 16, "variant": "aware", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 2, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 17, "variant": "FCI", "conflicts": 0, "sys_oriented": 3}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 17, "variant": "JCI123", "conflicts": 0, "sys_oriented": 3, "ctx_oriented": 4, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 17, "variant": "aware", "conflicts": 0, "sys_oriented": 3, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 18, "variant": "FCI", "conflicts": 0, "sys_oriented": 8}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 18, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 18, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 19, "variant": "FCI", "conflicts": 0, "sys_oriented": 3}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 19, "variant": "JCI123", "conflicts": 2, "sys_oriented": 10, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 19, "variant": "aware", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 20, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 7}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 20, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 20, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 7}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 21, "variant": "FCI", "conflicts": 0, "sys_oriented": 21, "sys_wrong": 7}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 21, "variant": "JCI123", "conflicts": 2, "sys_oriented": 21, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 21, "variant": "aware", "conflicts": 0, "sys_oriented": 21, "ctx_oriented": 2, "sys_wrong": 7}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 22, "variant": "FCI", "conflicts": 0, "sys_oriented": 6}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 22, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 22, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 23, "variant": "FCI", "conflicts": 0, "sys_oriented": 11, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 23, "variant": "JCI123", "conflicts": 2, "sys_oriented": 17, "ctx_oriented": 4, "sys_wrong": 2, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 23, "variant": "aware", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 2, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 24, "variant": "FCI", "conflicts": 0, "sys_oriented": 11, "sys_wrong": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 24, "variant": "JCI123", "conflicts": 2, "sys_oriented": 11, "ctx_oriented": 4, "sys_wrong": 1, "ctx_wrong": 2, "extra_adjacency": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 24, "variant": "aware", "conflicts": 0, "sys_oriented": 11, "ctx_oriented": 2, "sys_wrong": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 25, "variant": "FCI", "conflicts": 0, "sys_oriented": 15, "sys_wrong": 5}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 25, "variant": "JCI123", "conflicts": 2, "sys_oriented": 15, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 25, "variant": "aware", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 2, "sys_wrong": 5}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 26, "variant": "FCI", "conflicts": 0, "sys_oriented": 5}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 26, "variant": "JCI123", "conflicts": 2, "sys_oriented": 9, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 26, "variant": "aware", "conflicts": 0, "sys_oriented": 9, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 27, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 6}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 27, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 6, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 27, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 6}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 28, "variant": "FCI", "conflicts": 0, "sys_oriented": 11, "sys_wrong": 4}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 28, "variant": "JCI123", "conflicts": 2, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 28, "variant": "aware", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 2, "sys_wrong": 4}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 29, "variant": "FCI", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 2, "sys_wrong": 1, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 29, "variant": "JCI123", "conflicts": 3, "sys_oriented": 13, "ctx_oriented": 5, "ctx_wrong": 3, "sys_wrong": 1, "extra_adjacency": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 29, "variant": "aware", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 3, "sys_wrong": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 30, "variant": "FCI", "conflicts": 0, "sys_oriented": 3}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 30, "variant": "JCI123", "conflicts": 2, "sys_oriented": 9, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 30, "variant": "aware", "conflicts": 0, "sys_oriented": 9, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 31, "variant": "FCI", "conflicts": 0, "sys_oriented": 11, "sys_wrong": 3}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 31, "variant": "JCI123", "conflicts": 2, "sys_oriented": 15, "ctx_oriented": 4, "sys_wrong": 3, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 31, "variant": "aware", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 2, "sys_wrong": 3}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 32, "variant": "FCI", "conflicts": 0, "sys_oriented": 7}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 32, "variant": "JCI123", "conflicts": 2, "sys_oriented": 9, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 32, "variant": "aware", "conflicts": 0, "sys_oriented": 9, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 33, "variant": "FCI", "conflicts": 0, "sys_oriented": 11, "ctx_oriented": 2, "ctx_wrong": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 33, "variant": "JCI123", "conflicts": 1, "sys_oriented": 11, "ctx_oriented": 5, "ctx_wrong": 2, "extra_adjacency": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 33, "variant": "aware", "conflicts": 0, "sys_oriented": 11, "ctx_oriented": 3, "ctx_wrong": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 34, "variant": "FCI", "conflicts": 0, "sys_oriented": 11, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 34, "variant": "JCI123", "conflicts": 2, "sys_oriented": 11, "ctx_oriented": 4, "sys_wrong": 2, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 34, "variant": "aware", "conflicts": 0, "sys_oriented": 11, "ctx_oriented": 2, "sys_wrong": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 35, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 5}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 35, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 35, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 5}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 36, "variant": "FCI", "conflicts": 0, "sys_oriented": 6}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 36, "variant": "JCI123", "conflicts": 2, "sys_oriented": 6, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 36, "variant": "aware", "conflicts": 0, "sys_oriented": 6, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 37, "variant": "FCI", "conflicts": 0, "sys_oriented": 6}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 37, "variant": "JCI123", "conflicts": 2, "sys_oriented": 9, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 37, "variant": "aware", "conflicts": 0, "sys_oriented": 9, "ctx_oriented": 2}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 38, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 6}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 38, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 6, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 38, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 6}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 39, "variant": "FCI", "conflicts": 0, "sys_oriented": 28, "sys_wrong": 13}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 39, "variant": "JCI123", "conflicts": 2, "sys_oriented": 28, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "none", "kind": "tanh", "n": 10000, "k": 39, "variant": "aware", "conflicts": 0, "sys_oriented": 28, "ctx_oriented": 2, "sys_wrong": 13}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 0, "variant": "FCI", "conflicts": 0, "sys_oriented": 6, "ctx_oriented": 2, "ctx_wrong": 1, "sys_wrong": 4, "missing_adjacency": 1, "extra_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 0, "variant": "JCI123", "conflicts": 3, "sys_oriented": 9, "ctx_oriented": 5, "ctx_wrong": 3, "sys_wrong": 5, "missing_adjacency": 1, "extra_adjacency": 3}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 0, "variant": "aware", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 3, "ctx_wrong": 1, "sys_wrong": 4, "missing_adjacency": 1, "extra_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 1, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "sys_wrong": 14, "missing_adjacency": 9}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 1, "variant": "JCI123", "conflicts": 2, "sys_oriented": 18, "ctx_oriented": 4, "sys_wrong": 14, "ctx_wrong": 4, "missing_adjacency": 9, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 1, "variant": "aware", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 2, "sys_wrong": 14, "missing_adjacency": 9}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 2, "variant": "FCI", "conflicts": 0, "sys_oriented": 22, "ctx_oriented": 1, "sys_wrong": 14, "ctx_wrong": 1, "missing_adjacency": 3}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 2, "variant": "JCI123", "conflicts": 2, "sys_oriented": 22, "ctx_oriented": 4, "sys_wrong": 15, "ctx_wrong": 3, "missing_adjacency": 3, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 2, "variant": "aware", "conflicts": 1, "sys_oriented": 22, "ctx_oriented": 2, "sys_wrong": 14, "missing_adjacency": 3}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 3, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "sys_wrong": 14, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 3, "variant": "JCI123", "conflicts": 2, "sys_oriented": 18, "ctx_oriented": 4, "sys_wrong": 14, "ctx_wrong": 3, "missing_adjacency": 5, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 3, "variant": "aware", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 2, "sys_wrong": 14, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 4, "variant": "FCI", "conflicts": 0, "sys_oriented": 24, "sys_wrong": 14, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 4, "variant": "JCI123", "conflicts": 2, "sys_oriented": 24, "ctx_oriented": 4, "sys_wrong": 14, "ctx_wrong": 3, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 4, "variant": "aware", "conflicts": 0, "sys_oriented": 24, "ctx_oriented": 2, "sys_wrong": 14, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 5, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "sys_wrong": 15, "missing_adjacency": 6}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 5, "variant": "JCI123", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 4, "sys_wrong": 15, "ctx_wrong": 2, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 5, "variant": "aware", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 2, "sys_wrong": 15, "missing_adjacency": 6}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 6, "variant": "FCI", "conflicts": 0, "sys_oriented": 22, "sys_wrong": 14, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 6, "variant": "JCI123", "conflicts": 2, "sys_oriented": 22, "ctx_oriented": 4, "sys_wrong": 14, "ctx_wrong": 3, "missing_adjacency": 5, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 6, "variant": "aware", "conflicts": 0, "sys_oriented": 22, "ctx_oriented": 2, "sys_wrong": 14, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 7, "variant": "FCI", "conflicts": 0, "sys_oriented": 17, "sys_wrong": 13, "missing_adjacency": 7}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 7, "variant": "JCI123", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 2, "missing_adjacency": 6}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 7, "variant": "aware", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 2, "sys_wrong": 13, "missing_adjacency": 7}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 8, "variant": "FCI", "conflicts": 0, "sys_oriented": 2, "sys_wrong": 2, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 8, "variant": "JCI123", "conflicts": 2, "sys_oriented": 3, "ctx_oriented": 4, "ctx_wrong": 3, "sys_wrong": 2, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 8, "variant": "aware", "conflicts": 0, "sys_oriented": 3, "ctx_oriented": 2, "sys_wrong": 2, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 9, "variant": "FCI", "conflicts": 0, "sys_oriented": 8, "sys_wrong": 3, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 9, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "sys_wrong": 3, "ctx_wrong": 2, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 9, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2, "sys_wrong": 3, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 10, "variant": "FCI", "conflicts": 0, "sys_oriented": 7, "sys_wrong": 7, "missing_adjacency": 6}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 10, "variant": "JCI123", "conflicts": 2, "sys_oriented": 7, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 4, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 10, "variant": "aware", "conflicts": 0, "sys_oriented": 7, "ctx_oriented": 2, "sys_wrong": 7, "missing_adjacency": 6}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 11, "variant": "FCI", "conflicts": 0, "sys_oriented": 14, "sys_wrong": 5, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 11, "variant": "JCI123", "conflicts": 2, "sys_oriented": 14, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 3, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 11, "variant": "aware", "conflicts": 0, "sys_oriented": 14, "ctx_oriented": 2, "sys_wrong": 5, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 12, "variant": "FCI", "conflicts": 0, "sys_oriented": 10, "sys_wrong": 7, "missing_adjacency": 4}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 12, "variant": "JCI123", "conflicts": 2, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 8, "ctx_wrong": 4, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 12, "variant": "aware", "conflicts": 0, "sys_oriented": 11, "ctx_oriented": 2, "sys_wrong": 7, "missing_adjacency": 4}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 13, "variant": "FCI", "conflicts": 0, "sys_oriented": 5, "sys_wrong": 5, "missing_adjacency": 6}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 13, "variant": "JCI123", "conflicts": 0, "sys_oriented": 5, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 2, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 13, "variant": "aware", "conflicts": 0, "sys_oriented": 5, "ctx_oriented": 2, "sys_wrong": 5, "missing_adjacency": 6}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 14, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 9, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 14, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 3, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 14, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 15, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 2, "sys_wrong": 7, "ctx_wrong": 2, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 15, "variant": "JCI123", "conflicts": 3, "sys_oriented": 19, "ctx_oriented": 5, "sys_wrong": 8, "ctx_wrong": 5, "missing_adjacency": 1, "extra_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 15, "variant": "aware", "conflicts": 2, "sys_oriented": 18, "ctx_oriented": 3, "sys_wrong": 7, "ctx_wrong": 2, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 16, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "sys_wrong": 6}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 16, "variant": "JCI123", "conflicts": 2, "sys_oriented": 13, "ctx_oriented": 4, "sys_wrong": 6, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 16, "variant": "aware", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 2, "sys_wrong": 6}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 17, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "sys_wrong": 9, "missing_adjacency": 4}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 17, "variant": "JCI123", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 2, "missing_adjacency": 3}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 17, "variant": "aware", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 4}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 18, "variant": "FCI", "conflicts": 0, "sys_oriented": 13, "sys_wrong": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 18, "variant": "JCI123", "conflicts": 2, "sys_oriented": 13, "ctx_oriented": 4, "ctx_wrong": 2, "sys_wrong": 5, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 18, "variant": "aware", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 2, "sys_wrong": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 19, "variant": "FCI", "conflicts": 0, "sys_oriented": 17, "sys_wrong": 11, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 19, "variant": "JCI123", "conflicts": 2, "sys_oriented": 17, "ctx_oriented": 4, "sys_wrong": 11, "ctx_wrong": 4, "missing_adjacency": 5, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 19, "variant": "aware", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 2, "sys_wrong": 11, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 20, "variant": "FCI", "conflicts": 0, "sys_oriented": 5, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 20, "variant": "JCI123", "conflicts": 2, "sys_oriented": 6, "ctx_oriented": 4, "ctx_wrong": 3, "sys_wrong": 1, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 20, "variant": "aware", "conflicts": 0, "sys_oriented": 5, "ctx_oriented": 2, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 21, "variant": "FCI", "conflicts": 0, "sys_oriented": 8, "sys_wrong": 5, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 21, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 2, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 21, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2, "sys_wrong": 5, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 22, "variant": "FCI", "conflicts": 0, "sys_oriented": 24, "sys_wrong": 15, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 22, "variant": "JCI123", "conflicts": 2, "sys_oriented": 24, "ctx_oriented": 4, "sys_wrong": 15, "ctx_wrong": 3, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 22, "variant": "aware", "conflicts": 0, "sys_oriented": 24, "ctx_oriented": 2, "sys_wrong": 15, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 23, "variant": "FCI", "conflicts": 0, "sys_oriented": 15, "sys_wrong": 7, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 23, "variant": "JCI123", "conflicts": 2, "sys_oriented": 15, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 3, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 23, "variant": "aware", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 2, "sys_wrong": 7, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 24, "variant": "FCI", "conflicts": 0, "sys_oriented": 24, "ctx_oriented": 2, "sys_wrong": 14, "ctx_wrong": 2, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 24, "variant": "JCI123", "conflicts": 3, "sys_oriented": 24, "ctx_oriented": 5, "sys_wrong": 14, "ctx_wrong": 5, "missing_adjacency": 2, "extra_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 24, "variant": "aware", "conflicts": 0, "sys_oriented": 24, "ctx_oriented": 3, "sys_wrong": 14, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 25, "variant": "FCI", "conflicts": 0, "sys_oriented": 11, "sys_wrong": 4, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 25, "variant": "JCI123", "conflicts": 2, "sys_oriented": 11, "ctx_oriented": 4, "sys_wrong": 4, "ctx_wrong": 2, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 25, "variant": "aware", "conflicts": 0, "sys_oriented": 11, "ctx_oriented": 2, "sys_wrong": 4, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 26, "variant": "FCI", "conflicts": 0, "sys_oriented": 10, "sys_wrong": 10, "missing_adjacency": 4}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 26, "variant": "JCI123", "conflicts": 2, "sys_oriented": 10, "ctx_oriented": 4, "sys_wrong": 10, "ctx_wrong": 4, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 26, "variant": "aware", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 2, "sys_wrong": 10, "missing_adjacency": 4}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 27, "variant": "FCI", "conflicts": 0, "sys_oriented": 15, "sys_wrong": 11, "missing_adjacency": 3}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 27, "variant": "JCI123", "conflicts": 2, "sys_oriented": 15, "ctx_oriented": 4, "sys_wrong": 11, "ctx_wrong": 4, "missing_adjacency": 3, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 27, "variant": "aware", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 2, "sys_wrong": 11, "missing_adjacency": 3}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 28, "variant": "FCI", "conflicts": 0, "sys_oriented": 22, "sys_wrong": 12, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 28, "variant": "JCI123", "conflicts": 2, "sys_oriented": 22, "ctx_oriented": 4, "sys_wrong": 12, "ctx_wrong": 3, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 28, "variant": "aware", "conflicts": 0, "sys_oriented": 22, "ctx_oriented": 2, "sys_wrong": 12, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 29, "variant": "FCI", "conflicts": 1, "sys_oriented": 24, "sys_wrong": 13, "missing_adjacency": 3}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 29, "variant": "JCI123", "conflicts": 3, "sys_oriented": 24, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 3, "missing_adjacency": 3, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 29, "variant": "aware", "conflicts": 1, "sys_oriented": 24, "ctx_oriented": 2, "sys_wrong": 13, "missing_adjacency": 3}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 30, "variant": "FCI", "conflicts": 0, "sys_oriented": 17, "sys_wrong": 8, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 30, "variant": "JCI123", "conflicts": 2, "sys_oriented": 17, "ctx_oriented": 4, "sys_wrong": 8, "ctx_wrong": 3, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 30, "variant": "aware", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 2, "sys_wrong": 8, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 31, "variant": "FCI", "conflicts": 0, "sys_oriented": 6, "sys_wrong": 4}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 31, "variant": "JCI123", "conflicts": 2, "sys_oriented": 6, "ctx_oriented": 4, "sys_wrong": 4, "ctx_wrong": 3, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 31, "variant": "aware", "conflicts": 0, "sys_oriented": 6, "ctx_oriented": 2, "sys_wrong": 4}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 32, "variant": "FCI", "conflicts": 0, "sys_oriented": 15, "sys_wrong": 9, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 32, "variant": "JCI123", "conflicts": 2, "sys_oriented": 15, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 3, "missing_adjacency": 2, "extra_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 32, "variant": "aware", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 33, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "sys_wrong": 18, "missing_adjacency": 14}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 33, "variant": "JCI123", "conflicts": 2, "sys_oriented": 18, "ctx_oriented": 4, "sys_wrong": 18, "ctx_wrong": 4, "missing_adjacency": 14, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 33, "variant": "aware", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 2, "sys_wrong": 18, "missing_adjacency": 14}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 34, "variant": "FCI", "conflicts": 0, "sys_oriented": 22, "sys_wrong": 17, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 34, "variant": "JCI123", "conflicts": 2, "sys_oriented": 22, "ctx_oriented": 4, "sys_wrong": 17, "ctx_wrong": 4, "missing_adjacency": 5, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 34, "variant": "aware", "conflicts": 0, "sys_oriented": 22, "ctx_oriented": 2, "sys_wrong": 17, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 35, "variant": "FCI", "conflicts": 0, "sys_oriented": 7, "sys_wrong": 4, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 35, "variant": "JCI123", "conflicts": 2, "sys_oriented": 11, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 4, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 35, "variant": "aware", "conflicts": 0, "sys_oriented": 9, "ctx_oriented": 2, "sys_wrong": 4, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 36, "variant": "FCI", "conflicts": 0, "sys_oriented": 5, "sys_wrong": 2, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 36, "variant": "JCI123", "conflicts": 2, "sys_oriented": 11, "ctx_oriented": 4, "sys_wrong": 4, "ctx_wrong": 4, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 36, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2, "sys_wrong": 2, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 37, "variant": "FCI", "conflicts": 0, "sys_oriented": 16, "sys_wrong": 14, "missing_adjacency": 4}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 37, "variant": "JCI123", "conflicts": 2, "sys_oriented": 18, "ctx_oriented": 4, "sys_wrong": 15, "ctx_wrong": 4, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 37, "variant": "aware", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 2, "sys_wrong": 14, "missing_adjacency": 4}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 38, "variant": "FCI", "conflicts": 0, "sys_oriented": 14, "sys_wrong": 5, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 38, "variant": "JCI123", "conflicts": 2, "sys_oriented": 14, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 3, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 38, "variant": "aware", "conflicts": 0, "sys_oriented": 14, "ctx_oriented": 2, "sys_wrong": 5, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 39, "variant": "FCI", "conflicts": 0, "sys_oriented": 7, "sys_wrong": 3, "missing_adjacency": 3}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 39, "variant": "JCI123", "conflicts": 2, "sys_oriented": 7, "ctx_oriented": 4, "ctx_wrong": 3, "sys_wrong": 3, "missing_adjacency": 3, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 2000, "k": 39, "variant": "aware", "conflicts": 0, "sys_oriented": 7, "ctx_oriented": 2, "sys_wrong": 3, "missing_adjacency": 3}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 0, "variant": "FCI", "conflicts": 0, "sys_oriented": 6, "sys_wrong": 2, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 0, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "ctx_wrong": 3, "sys_wrong": 3, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 0, "variant": "aware", "conflicts": 0, "sys_oriented": 7, "ctx_oriented": 2, "sys_wrong": 2, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 1, "variant": "FCI", "conflicts": 0, "sys_oriented": 23, "sys_wrong": 16, "missing_adjacency": 8}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 1, "variant": "JCI123", "conflicts": 2, "sys_oriented": 23, "ctx_oriented": 4, "sys_wrong": 16, "ctx_wrong": 4, "missing_adjacency": 8, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 1, "variant": "aware", "conflicts": 0, "sys_oriented": 23, "ctx_oriented": 2, "sys_wrong": 16, "missing_adjacency": 8}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 2, "variant": "FCI", "conflicts": 0, "sys_oriented": 24, "sys_wrong": 15, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 2, "variant": "JCI123", "conflicts": 2, "sys_oriented": 24, "ctx_oriented": 4, "sys_wrong": 15, "ctx_wrong": 3, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 2, "variant": "aware", "conflicts": 0, "sys_oriented": 24, "ctx_oriented": 2, "sys_wrong": 15, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 3, "variant": "FCI", "conflicts": 0, "sys_oriented": 16, "sys_wrong": 11, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 3, "variant": "JCI123", "conflicts": 2, "sys_oriented": 16, "ctx_oriented": 4, "sys_wrong": 11, "ctx_wrong": 3, "missing_adjacency": 5, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 3, "variant": "aware", "conflicts": 0, "sys_oriented": 16, "ctx_oriented": 2, "sys_wrong": 11, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 4, "variant": "FCI", "conflicts": 0, "sys_oriented": 24, "sys_wrong": 11, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 4, "variant": "JCI123", "conflicts": 2, "sys_oriented": 24, "ctx_oriented": 4, "sys_wrong": 11, "ctx_wrong": 3, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 4, "variant": "aware", "conflicts": 0, "sys_oriented": 24, "ctx_oriented": 2, "sys_wrong": 11, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 5, "variant": "FCI", "conflicts": 0, "sys_oriented": 17, "sys_wrong": 13, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 5, "variant": "JCI123", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 2, "missing_adjacency": 4}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 5, "variant": "aware", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 2, "sys_wrong": 13, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 6, "variant": "FCI", "conflicts": 0, "sys_oriented": 17, "sys_wrong": 9, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 6, "variant": "JCI123", "conflicts": 2, "sys_oriented": 17, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 3, "missing_adjacency": 5, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 6, "variant": "aware", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 7, "variant": "FCI", "conflicts": 0, "sys_oriented": 19, "sys_wrong": 14, "missing_adjacency": 6}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 7, "variant": "JCI123", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 14, "ctx_wrong": 2, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 7, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 2, "sys_wrong": 14, "missing_adjacency": 6}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 8, "variant": "FCI", "conflicts": 0, "sys_oriented": 2, "sys_wrong": 2, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 8, "variant": "JCI123", "conflicts": 2, "sys_oriented": 3, "ctx_oriented": 4, "ctx_wrong": 3, "sys_wrong": 2, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 8, "variant": "aware", "conflicts": 0, "sys_oriented": 3, "ctx_oriented": 2, "sys_wrong": 2, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 9, "variant": "FCI", "conflicts": 0, "sys_oriented": 6, "sys_wrong": 2, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 9, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "sys_wrong": 2, "ctx_wrong": 2, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 9, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2, "sys_wrong": 2, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 10, "variant": "FCI", "conflicts": 0, "sys_oriented": 8, "sys_wrong": 7, "missing_adjacency": 6}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 10, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 4, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 10, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2, "sys_wrong": 7, "missing_adjacency": 6}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 11, "variant": "FCI", "conflicts": 0, "sys_oriented": 14, "sys_wrong": 5, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 11, "variant": "JCI123", "conflicts": 2, "sys_oriented": 14, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 3, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 11, "variant": "aware", "conflicts": 0, "sys_oriented": 14, "ctx_oriented": 2, "sys_wrong": 5, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 12, "variant": "FCI", "conflicts": 0, "sys_oriented": 10, "sys_wrong": 6, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 12, "variant": "JCI123", "conflicts": 2, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 4, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 12, "variant": "aware", "conflicts": 0, "sys_oriented": 11, "ctx_oriented": 2, "sys_wrong": 6, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 13, "variant": "FCI", "conflicts": 0, "sys_oriented": 5, "sys_wrong": 5, "missing_adjacency": 6}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 13, "variant": "JCI123", "conflicts": 0, "sys_oriented": 5, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 2, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 13, "variant": "aware", "conflicts": 0, "sys_oriented": 5, "ctx_oriented": 2, "sys_wrong": 5, "missing_adjacency": 6}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 14, "variant": "FCI", "conflicts": 0, "sys_oriented": 23, "ctx_oriented": 1, "sys_wrong": 14, "ctx_wrong": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 14, "variant": "JCI123", "conflicts": 1, "sys_oriented": 23, "ctx_oriented": 5, "sys_wrong": 13, "ctx_wrong": 3, "extra_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 14, "variant": "aware", "conflicts": 0, "sys_oriented": 23, "ctx_oriented": 3, "sys_wrong": 13, "ctx_wrong": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 15, "variant": "FCI", "conflicts": 0, "sys_oriented": 15, "sys_wrong": 8}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 15, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 10, "ctx_wrong": 4, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 15, "variant": "aware", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 2, "sys_wrong": 8}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 16, "variant": "FCI", "conflicts": 0, "sys_oriented": 3}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 16, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 16, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 17, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "sys_wrong": 7, "missing_adjacency": 3}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 17, "variant": "JCI123", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 2, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 17, "variant": "aware", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 2, "sys_wrong": 7, "missing_adjacency": 3}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 18, "variant": "FCI", "conflicts": 0, "sys_oriented": 7, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 18, "variant": "JCI123", "conflicts": 2, "sys_oriented": 7, "ctx_oriented": 4, "ctx_wrong": 2, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 18, "variant": "aware", "conflicts": 0, "sys_oriented": 7, "ctx_oriented": 2, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 19, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "sys_wrong": 7, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 19, "variant": "JCI123", "conflicts": 2, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 4, "missing_adjacency": 5, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 19, "variant": "aware", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 2, "sys_wrong": 7, "missing_adjacency": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 20, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "sys_wrong": 7}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 20, "variant": "JCI123", "conflicts": 2, "sys_oriented": 18, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 3, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 20, "variant": "aware", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 2, "sys_wrong": 7}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 21, "variant": "FCI", "conflicts": 0, "sys_oriented": 9, "sys_wrong": 4, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 21, "variant": "JCI123", "conflicts": 2, "sys_oriented": 9, "ctx_oriented": 4, "sys_wrong": 4, "ctx_wrong": 2, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 21, "variant": "aware", "conflicts": 0, "sys_oriented": 9, "ctx_oriented": 2, "sys_wrong": 4, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 22, "variant": "FCI", "conflicts": 0, "sys_oriented": 24, "sys_wrong": 15, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 22, "variant": "JCI123", "conflicts": 2, "sys_oriented": 24, "ctx_oriented": 4, "sys_wrong": 15, "ctx_wrong": 3, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 22, "variant": "aware", "conflicts": 0, "sys_oriented": 24, "ctx_oriented": 2, "sys_wrong": 15, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 23, "variant": "FCI", "conflicts": 0, "sys_oriented": 10, "sys_wrong": 5, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 23, "variant": "JCI123", "conflicts": 2, "sys_oriented": 10, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 3, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 23, "variant": "aware", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 2, "sys_wrong": 5, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 24, "variant": "FCI", "conflicts": 0, "sys_oriented": 23, "ctx_oriented": 1, "sys_wrong": 11, "ctx_wrong": 1, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 24, "variant": "JCI123", "conflicts": 2, "sys_oriented": 23, "ctx_oriented": 4, "sys_wrong": 12, "ctx_wrong": 4, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 24, "variant": "aware", "conflicts": 1, "sys_oriented": 23, "ctx_oriented": 2, "sys_wrong": 11, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 25, "variant": "FCI", "conflicts": 0, "sys_oriented": 10, "sys_wrong": 3}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 25, "variant": "JCI123", "conflicts": 2, "sys_oriented": 10, "ctx_oriented": 4, "sys_wrong": 3, "ctx_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 25, "variant": "aware", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 2, "sys_wrong": 3}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 26, "variant": "FCI", "conflicts": 0, "sys_oriented": 9, "sys_wrong": 7, "missing_adjacency": 4}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 26, "variant": "JCI123", "conflicts": 2, "sys_oriented": 11, "ctx_oriented": 4, "sys_wrong": 8, "ctx_wrong": 4, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 26, "variant": "aware", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 2, "sys_wrong": 7, "missing_adjacency": 4}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 27, "variant": "FCI", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 1, "sys_wrong": 10, "ctx_wrong": 1, "missing_adjacency": 3}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 27, "variant": "JCI123", "conflicts": 2, "sys_oriented": 15, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 4, "missing_adjacency": 3, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 27, "variant": "aware", "conflicts": 1, "sys_oriented": 15, "ctx_oriented": 2, "sys_wrong": 10, "missing_adjacency": 3}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 28, "variant": "FCI", "conflicts": 0, "sys_oriented": 24, "sys_wrong": 13, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 28, "variant": "JCI123", "conflicts": 2, "sys_oriented": 24, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 3, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 28, "variant": "aware", "conflicts": 0, "sys_oriented": 24, "ctx_oriented": 2, "sys_wrong": 13, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 29, "variant": "FCI", "conflicts": 0, "sys_oriented": 23, "sys_wrong": 13, "missing_adjacency": 3}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 29, "variant": "JCI123", "conflicts": 2, "sys_oriented": 23, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 3, "missing_adjacency": 3, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 29, "variant": "aware", "conflicts": 0, "sys_oriented": 23, "ctx_oriented": 2, "sys_wrong": 13, "missing_adjacency": 3}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 30, "variant": "FCI", "conflicts": 0, "sys_oriented": 9, "sys_wrong": 3, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 30, "variant": "JCI123", "conflicts": 2, "sys_oriented": 9, "ctx_oriented": 4, "sys_wrong": 3, "ctx_wrong": 3, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 30, "variant": "aware", "conflicts": 0, "sys_oriented": 9, "ctx_oriented": 2, "sys_wrong": 3, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 31, "variant": "FCI", "conflicts": 0, "sys_oriented": 4, "sys_wrong": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 31, "variant": "JCI123", "conflicts": 2, "sys_oriented": 4, "ctx_oriented": 4, "ctx_wrong": 3, "sys_wrong": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 31, "variant": "aware", "conflicts": 0, "sys_oriented": 4, "ctx_oriented": 2, "sys_wrong": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 32, "variant": "FCI", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 3, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 32, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 3, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 32, "variant": "aware", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 3, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 33, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "sys_wrong": 18, "missing_adjacency": 14}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 33, "variant": "JCI123", "conflicts": 2, "sys_oriented": 18, "ctx_oriented": 4, "sys_wrong": 18, "ctx_wrong": 4, "missing_adjacency": 14, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 33, "variant": "aware", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 2, "sys_wrong": 18, "missing_adjacency": 14}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 34, "variant": "FCI", "conflicts": 0, "sys_oriented": 25, "ctx_oriented": 2, "sys_wrong": 20, "ctx_wrong": 2, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 34, "variant": "JCI123", "conflicts": 3, "sys_oriented": 25, "ctx_oriented": 5, "sys_wrong": 20, "ctx_wrong": 5, "missing_adjacency": 4, "extra_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 34, "variant": "aware", "conflicts": 2, "sys_oriented": 25, "ctx_oriented": 3, "sys_wrong": 20, "ctx_wrong": 2, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 35, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 2, "sys_wrong": 6, "ctx_wrong": 2, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 35, "variant": "JCI123", "conflicts": 1, "sys_oriented": 12, "ctx_oriented": 5, "sys_wrong": 6, "ctx_wrong": 3, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 35, "variant": "aware", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 3, "sys_wrong": 6, "missing_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 36, "variant": "FCI", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 1, "sys_wrong": 12, "ctx_wrong": 1, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 36, "variant": "JCI123", "conflicts": 2, "sys_oriented": 17, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 4, "missing_adjacency": 1, "extra_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 36, "variant": "aware", "conflicts": 1, "sys_oriented": 17, "ctx_oriented": 2, "sys_wrong": 12, "missing_adjacency": 1, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 37, "variant": "FCI", "conflicts": 0, "sys_oriented": 16, "sys_wrong": 12, "missing_adjacency": 4}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 37, "variant": "JCI123", "conflicts": 2, "sys_oriented": 18, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 4, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 37, "variant": "aware", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 2, "sys_wrong": 12, "missing_adjacency": 4}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 38, "variant": "FCI", "conflicts": 0, "sys_oriented": 11, "sys_wrong": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 38, "variant": "JCI123", "conflicts": 2, "sys_oriented": 16, "ctx_oriented": 4, "ctx_wrong": 3, "sys_wrong": 5, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 38, "variant": "aware", "conflicts": 0, "sys_oriented": 16, "ctx_oriented": 2, "sys_wrong": 5}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 39, "variant": "FCI", "conflicts": 0, "sys_oriented": 8, "sys_wrong": 4, "missing_adjacency": 2}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 39, "variant": "JCI123", "conflicts": 2, "sys_oriented": 8, "ctx_oriented": 4, "sys_wrong": 4, "ctx_wrong": 3, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "none", "selection": "random2", "kind": "tanh", "n": 10000, "k": 39, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2, "sys_wrong": 4, "missing_adjacency": 2}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 0, "variant": "FCI", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 2, "missing_adjacency": 7, "extra_adjacency": 2}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 0, "variant": "JCI123", "conflicts": 2, "sys_oriented": 13, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 2, "missing_adjacency": 7, "extra_adjacency": 2}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 0, "variant": "aware", "conflicts": 2, "sys_oriented": 13, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 2, "missing_adjacency": 7, "extra_adjacency": 2}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 1, "variant": "FCI", "conflicts": 0, "sys_oriented": 25, "sys_wrong": 12, "missing_adjacency": 7, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 1, "variant": "JCI123", "conflicts": 2, "sys_oriented": 25, "ctx_oriented": 4, "sys_wrong": 12, "ctx_wrong": 2, "missing_adjacency": 7, "extra_adjacency": 2}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 1, "variant": "aware", "conflicts": 0, "sys_oriented": 25, "ctx_oriented": 2, "sys_wrong": 12, "missing_adjacency": 7, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 2, "variant": "FCI", "conflicts": 0, "sys_oriented": 19, "sys_wrong": 11, "missing_adjacency": 11}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 2, "variant": "JCI123", "conflicts": 2, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 11, "ctx_wrong": 2, "missing_adjacency": 11, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 2, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 2, "sys_wrong": 11, "missing_adjacency": 11}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 3, "variant": "FCI", "conflicts": 0, "sys_oriented": 19, "sys_wrong": 9, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 3, "variant": "JCI123", "conflicts": 2, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 2, "missing_adjacency": 8, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 3, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 4, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "sys_wrong": 5, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 4, "variant": "JCI123", "conflicts": 2, "sys_oriented": 13, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 2, "missing_adjacency": 5, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 4, "variant": "aware", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 2, "sys_wrong": 5, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 5, "variant": "FCI", "conflicts": 0, "sys_oriented": 9, "sys_wrong": 3, "missing_adjacency": 2}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 5, "variant": "JCI123", "conflicts": 2, "sys_oriented": 9, "ctx_oriented": 4, "sys_wrong": 3, "ctx_wrong": 2, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 5, "variant": "aware", "conflicts": 0, "sys_oriented": 9, "ctx_oriented": 2, "sys_wrong": 3, "missing_adjacency": 2}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 6, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "sys_wrong": 10, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 6, "variant": "JCI123", "conflicts": 1, "sys_oriented": 18, "ctx_oriented": 3, "sys_wrong": 10, "ctx_wrong": 1, "missing_adjacency": 8, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 6, "variant": "aware", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 1, "sys_wrong": 10, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 7, "variant": "FCI", "conflicts": 0, "sys_oriented": 11, "sys_wrong": 8, "missing_adjacency": 12}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 7, "variant": "JCI123", "conflicts": 2, "sys_oriented": 11, "ctx_oriented": 4, "sys_wrong": 8, "ctx_wrong": 2, "missing_adjacency": 12, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 7, "variant": "aware", "conflicts": 0, "sys_oriented": 11, "ctx_oriented": 2, "sys_wrong": 8, "missing_adjacency": 12}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 8, "variant": "FCI", "conflicts": 0, "sys_oriented": 26, "sys_wrong": 15, "missing_adjacency": 12}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 8, "variant": "JCI123", "conflicts": 2, "sys_oriented": 26, "ctx_oriented": 4, "sys_wrong": 15, "ctx_wrong": 2, "missing_adjacency": 12, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 8, "variant": "aware", "conflicts": 0, "sys_oriented": 26, "ctx_oriented": 2, "sys_wrong": 15, "missing_adjacency": 12}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 9, "variant": "FCI", "conflicts": 0, "sys_oriented": 26, "sys_wrong": 14, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 9, "variant": "JCI123", "conflicts": 2, "sys_oriented": 26, "ctx_oriented": 4, "sys_wrong": 14, "ctx_wrong": 2, "missing_adjacency": 8, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 9, "variant": "aware", "conflicts": 0, "sys_oriented": 26, "ctx_oriented": 2, "sys_wrong": 14, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 10, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 8, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 10, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 8, "ctx_wrong": 2, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 10, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 8, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 11, "variant": "FCI", "conflicts": 0, "sys_oriented": 14, "sys_wrong": 8, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 11, "variant": "JCI123", "conflicts": 0, "sys_oriented": 14, "ctx_oriented": 3, "sys_wrong": 8, "missing_adjacency": 5, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 11, "variant": "aware", "conflicts": 0, "sys_oriented": 14, "ctx_oriented": 1, "sys_wrong": 8, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 12, "variant": "FCI", "conflicts": 0, "sys_oriented": 19, "sys_wrong": 10, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 12, "variant": "JCI123", "conflicts": 2, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 10, "ctx_wrong": 2, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 12, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 2, "sys_wrong": 10, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 13, "variant": "FCI", "conflicts": 0, "sys_oriented": 13, "sys_wrong": 8, "missing_adjacency": 13}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 13, "variant": "JCI123", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 4, "sys_wrong": 8, "missing_adjacency": 13, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 13, "variant": "aware", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 2, "sys_wrong": 8, "missing_adjacency": 13}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 14, "variant": "FCI", "conflicts": 0, "sys_oriented": 9, "sys_wrong": 4, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 14, "variant": "JCI123", "conflicts": 2, "sys_oriented": 9, "ctx_oriented": 4, "sys_wrong": 4, "ctx_wrong": 2, "missing_adjacency": 8, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 14, "variant": "aware", "conflicts": 0, "sys_oriented": 9, "ctx_oriented": 2, "sys_wrong": 4, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 15, "variant": "FCI", "conflicts": 0, "sys_oriented": 19, "sys_wrong": 9, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 15, "variant": "JCI123", "conflicts": 1, "sys_oriented": 19, "ctx_oriented": 3, "sys_wrong": 9, "ctx_wrong": 1, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 15, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 1, "sys_wrong": 9, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 16, "variant": "FCI", "conflicts": 0, "sys_oriented": 9, "ctx_oriented": 4, "sys_wrong": 3, "ctx_wrong": 2, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 16, "variant": "JCI123", "conflicts": 2, "sys_oriented": 9, "ctx_oriented": 4, "sys_wrong": 3, "ctx_wrong": 2, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 16, "variant": "aware", "conflicts": 2, "sys_oriented": 9, "ctx_oriented": 4, "sys_wrong": 3, "ctx_wrong": 2, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 17, "variant": "FCI", "conflicts": 0, "sys_oriented": 16, "sys_wrong": 6, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 17, "variant": "JCI123", "conflicts": 1, "sys_oriented": 16, "ctx_oriented": 5, "sys_wrong": 6, "ctx_wrong": 1, "missing_adjacency": 6, "extra_adjacency": 2}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 17, "variant": "aware", "conflicts": 0, "sys_oriented": 16, "ctx_oriented": 3, "sys_wrong": 6, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 18, "variant": "FCI", "conflicts": 0, "sys_oriented": 23, "sys_wrong": 10, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 18, "variant": "JCI123", "conflicts": 2, "sys_oriented": 23, "ctx_oriented": 4, "sys_wrong": 10, "ctx_wrong": 2, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 18, "variant": "aware", "conflicts": 0, "sys_oriented": 23, "ctx_oriented": 2, "sys_wrong": 10, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 19, "variant": "FCI", "conflicts": 0, "sys_oriented": 11, "sys_wrong": 7, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 19, "variant": "JCI123", "conflicts": 2, "sys_oriented": 11, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 2, "missing_adjacency": 4, "extra_adjacency": 2}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 19, "variant": "aware", "conflicts": 0, "sys_oriented": 11, "ctx_oriented": 2, "sys_wrong": 7, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 20, "variant": "FCI", "conflicts": 0, "sys_oriented": 9, "sys_wrong": 3, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 20, "variant": "JCI123", "conflicts": 2, "sys_oriented": 9, "ctx_oriented": 4, "sys_wrong": 3, "ctx_wrong": 2, "missing_adjacency": 7, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 20, "variant": "aware", "conflicts": 0, "sys_oriented": 9, "ctx_oriented": 2, "sys_wrong": 3, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 21, "variant": "FCI", "conflicts": 0, "sys_oriented": 24, "sys_wrong": 13, "missing_adjacency": 10}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 21, "variant": "JCI123", "conflicts": 2, "sys_oriented": 24, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 2, "missing_adjacency": 10, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 21, "variant": "aware", "conflicts": 0, "sys_oriented": 24, "ctx_oriented": 2, "sys_wrong": 13, "missing_adjacency": 10}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 22, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 2, "sys_wrong": 8, "ctx_wrong": 1, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 22, "variant": "JCI123", "conflicts": 2, "sys_oriented": 18, "ctx_oriented": 5, "sys_wrong": 8, "ctx_wrong": 1, "missing_adjacency": 4, "extra_adjacency": 2}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 22, "variant": "aware", "conflicts": 2, "sys_oriented": 18, "ctx_oriented": 3, "sys_wrong": 8, "ctx_wrong": 1, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 23, "variant": "FCI", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 1, "sys_wrong": 9, "ctx_wrong": 1, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 23, "variant": "JCI123", "conflicts": 2, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 8, "ctx_wrong": 2, "missing_adjacency": 9, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 23, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 2, "sys_wrong": 8, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 24, "variant": "FCI", "conflicts": 0, "sys_oriented": 15, "sys_wrong": 9, "missing_adjacency": 3, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 24, "variant": "JCI123", "conflicts": 2, "sys_oriented": 15, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 2, "missing_adjacency": 3, "extra_adjacency": 2}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 24, "variant": "aware", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 3, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 25, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "sys_wrong": 5, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 25, "variant": "JCI123", "conflicts": 2, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 2, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 25, "variant": "aware", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 2, "sys_wrong": 5, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 26, "variant": "FCI", "conflicts": 0, "sys_oriented": 13, "sys_wrong": 6, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 26, "variant": "JCI123", "conflicts": 2, "sys_oriented": 13, "ctx_oriented": 4, "sys_wrong": 6, "ctx_wrong": 2, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 26, "variant": "aware", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 2, "sys_wrong": 6, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 27, "variant": "FCI", "conflicts": 0, "sys_oriented": 21, "sys_wrong": 13, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 27, "variant": "JCI123", "conflicts": 2, "sys_oriented": 21, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 2, "missing_adjacency": 9, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 27, "variant": "aware", "conflicts": 0, "sys_oriented": 21, "ctx_oriented": 2, "sys_wrong": 13, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 28, "variant": "FCI", "conflicts": 0, "sys_oriented": 19, "sys_wrong": 9, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 28, "variant": "JCI123", "conflicts": 2, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 2, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 28, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 29, "variant": "FCI", "conflicts": 0, "sys_oriented": 11, "sys_wrong": 9, "missing_adjacency": 12}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 29, "variant": "JCI123", "conflicts": 2, "sys_oriented": 11, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 2, "missing_adjacency": 12, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 29, "variant": "aware", "conflicts": 0, "sys_oriented": 11, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 12}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 30, "variant": "FCI", "conflicts": 0, "sys_oriented": 13, "sys_wrong": 6, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 30, "variant": "JCI123", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 4, "sys_wrong": 6, "missing_adjacency": 6, "extra_adjacency": 2}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 30, "variant": "aware", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 2, "sys_wrong": 6, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 31, "variant": "FCI", "conflicts": 0, "sys_oriented": 16, "sys_wrong": 9, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 31, "variant": "JCI123", "conflicts": 2, "sys_oriented": 16, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 2, "missing_adjacency": 5, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 31, "variant": "aware", "conflicts": 0, "sys_oriented": 16, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 32, "variant": "FCI", "conflicts": 0, "sys_oriented": 24, "sys_wrong": 15, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 32, "variant": "JCI123", "conflicts": 2, "sys_oriented": 24, "ctx_oriented": 4, "sys_wrong": 15, "ctx_wrong": 2, "missing_adjacency": 8, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 32, "variant": "aware", "conflicts": 0, "sys_oriented": 24, "ctx_oriented": 2, "sys_wrong": 15, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 33, "variant": "FCI", "conflicts": 0, "sys_oriented": 11, "sys_wrong": 6, "missing_adjacency": 3}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 33, "variant": "JCI123", "conflicts": 2, "sys_oriented": 11, "ctx_oriented": 4, "sys_wrong": 6, "ctx_wrong": 2, "missing_adjacency": 3, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 33, "variant": "aware", "conflicts": 0, "sys_oriented": 11, "ctx_oriented": 2, "sys_wrong": 6, "missing_adjacency": 3}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 34, "variant": "FCI", "conflicts": 0, "sys_oriented": 15, "sys_wrong": 8, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 34, "variant": "JCI123", "conflicts": 2, "sys_oriented": 15, "ctx_oriented": 4, "sys_wrong": 8, "ctx_wrong": 2, "missing_adjacency": 7, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 34, "variant": "aware", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 2, "sys_wrong": 8, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 35, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "sys_wrong": 8, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 35, "variant": "JCI123", "conflicts": 2, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 8, "ctx_wrong": 2, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 35, "variant": "aware", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 2, "sys_wrong": 8, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 36, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "sys_wrong": 8, "missing_adjacency": 10}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 36, "variant": "JCI123", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 4, "sys_wrong": 8, "missing_adjacency": 10, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 36, "variant": "aware", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 2, "sys_wrong": 8, "missing_adjacency": 10}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 37, "variant": "FCI", "conflicts": 0, "sys_oriented": 16, "sys_wrong": 7, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 37, "variant": "JCI123", "conflicts": 2, "sys_oriented": 16, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 2, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 37, "variant": "aware", "conflicts": 0, "sys_oriented": 16, "ctx_oriented": 2, "sys_wrong": 7, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 38, "variant": "FCI", "conflicts": 0, "sys_oriented": 14, "sys_wrong": 5, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 38, "variant": "JCI123", "conflicts": 2, "sys_oriented": 14, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 2, "missing_adjacency": 9, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 38, "variant": "aware", "conflicts": 0, "sys_oriented": 14, "ctx_oriented": 2, "sys_wrong": 5, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 39, "variant": "FCI", "conflicts": 0, "sys_oriented": 24, "sys_wrong": 16, "missing_adjacency": 15}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 39, "variant": "JCI123", "conflicts": 2, "sys_oriented": 24, "ctx_oriented": 4, "sys_wrong": 16, "ctx_wrong": 2, "missing_adjacency": 15, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 2000, "k": 39, "variant": "aware", "conflicts": 0, "sys_oriented": 24, "ctx_oriented": 2, "sys_wrong": 16, "missing_adjacency": 15}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 0, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 2, "sys_wrong": 4, "ctx_wrong": 2, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 0, "variant": "JCI123", "conflicts": 3, "sys_oriented": 12, "ctx_oriented": 5, "sys_wrong": 4, "ctx_wrong": 3, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 0, "variant": "aware", "conflicts": 2, "sys_oriented": 12, "ctx_oriented": 3, "sys_wrong": 4, "ctx_wrong": 2, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 1, "variant": "FCI", "conflicts": 0, "sys_oriented": 24, "ctx_oriented": 1, "sys_wrong": 15, "ctx_wrong": 1, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 1, "variant": "JCI123", "conflicts": 2, "sys_oriented": 22, "ctx_oriented": 4, "sys_wrong": 10, "ctx_wrong": 2, "missing_adjacency": 7, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 1, "variant": "aware", "conflicts": 0, "sys_oriented": 22, "ctx_oriented": 2, "sys_wrong": 10, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 2, "variant": "FCI", "conflicts": 0, "sys_oriented": 23, "sys_wrong": 15, "missing_adjacency": 10}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 2, "variant": "JCI123", "conflicts": 2, "sys_oriented": 23, "ctx_oriented": 4, "sys_wrong": 15, "ctx_wrong": 2, "missing_adjacency": 10, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 2, "variant": "aware", "conflicts": 0, "sys_oriented": 23, "ctx_oriented": 2, "sys_wrong": 15, "missing_adjacency": 10}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 3, "variant": "FCI", "conflicts": 0, "sys_oriented": 10, "sys_wrong": 3, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 3, "variant": "JCI123", "conflicts": 2, "sys_oriented": 10, "ctx_oriented": 4, "sys_wrong": 3, "ctx_wrong": 2, "missing_adjacency": 8, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 3, "variant": "aware", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 2, "sys_wrong": 3, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 4, "variant": "FCI", "conflicts": 0, "sys_oriented": 5, "sys_wrong": 2, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 4, "variant": "JCI123", "conflicts": 2, "sys_oriented": 6, "ctx_oriented": 4, "sys_wrong": 2, "ctx_wrong": 2, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 4, "variant": "aware", "conflicts": 0, "sys_oriented": 6, "ctx_oriented": 2, "sys_wrong": 2, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 5, "variant": "FCI", "conflicts": 0, "sys_oriented": 9, "sys_wrong": 3, "missing_adjacency": 2}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 5, "variant": "JCI123", "conflicts": 2, "sys_oriented": 9, "ctx_oriented": 4, "sys_wrong": 3, "ctx_wrong": 2, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 5, "variant": "aware", "conflicts": 0, "sys_oriented": 9, "ctx_oriented": 2, "sys_wrong": 3, "missing_adjacency": 2}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 6, "variant": "FCI", "conflicts": 0, "sys_oriented": 15, "sys_wrong": 6, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 6, "variant": "JCI123", "conflicts": 2, "sys_oriented": 15, "ctx_oriented": 4, "sys_wrong": 6, "ctx_wrong": 2, "missing_adjacency": 7, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 6, "variant": "aware", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 2, "sys_wrong": 6, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 7, "variant": "FCI", "conflicts": 0, "sys_oriented": 22, "sys_wrong": 13, "missing_adjacency": 11}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 7, "variant": "JCI123", "conflicts": 2, "sys_oriented": 22, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 2, "missing_adjacency": 11, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 7, "variant": "aware", "conflicts": 0, "sys_oriented": 22, "ctx_oriented": 2, "sys_wrong": 13, "missing_adjacency": 11}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 8, "variant": "FCI", "conflicts": 0, "sys_oriented": 32, "sys_wrong": 16, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 8, "variant": "JCI123", "conflicts": 2, "sys_oriented": 32, "ctx_oriented": 4, "sys_wrong": 16, "ctx_wrong": 2, "missing_adjacency": 9, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 8, "variant": "aware", "conflicts": 0, "sys_oriented": 32, "ctx_oriented": 2, "sys_wrong": 16, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 9, "variant": "FCI", "conflicts": 0, "sys_oriented": 27, "sys_wrong": 13, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 9, "variant": "JCI123", "conflicts": 2, "sys_oriented": 27, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 2, "missing_adjacency": 8, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 9, "variant": "aware", "conflicts": 0, "sys_oriented": 27, "ctx_oriented": 2, "sys_wrong": 13, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 10, "variant": "FCI", "conflicts": 0, "sys_oriented": 24, "sys_wrong": 9, "missing_adjacency": 3}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 10, "variant": "JCI123", "conflicts": 2, "sys_oriented": 24, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 2, "missing_adjacency": 3, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 10, "variant": "aware", "conflicts": 0, "sys_oriented": 24, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 3}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 11, "variant": "FCI", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 2, "sys_wrong": 9, "ctx_wrong": 2, "missing_adjacency": 3}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 11, "variant": "JCI123", "conflicts": 3, "sys_oriented": 16, "ctx_oriented": 5, "sys_wrong": 8, "ctx_wrong": 3, "missing_adjacency": 3, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 11, "variant": "aware", "conflicts": 0, "sys_oriented": 16, "ctx_oriented": 3, "sys_wrong": 8, "missing_adjacency": 3}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 12, "variant": "FCI", "conflicts": 0, "sys_oriented": 19, "sys_wrong": 10, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 12, "variant": "JCI123", "conflicts": 2, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 10, "ctx_wrong": 2, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 12, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 2, "sys_wrong": 10, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 13, "variant": "FCI", "conflicts": 0, "sys_oriented": 13, "sys_wrong": 7, "missing_adjacency": 12}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 13, "variant": "JCI123", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 4, "sys_wrong": 7, "missing_adjacency": 12, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 13, "variant": "aware", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 2, "sys_wrong": 7, "missing_adjacency": 12}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 14, "variant": "FCI", "conflicts": 0, "sys_oriented": 11, "ctx_oriented": 2, "sys_wrong": 4, "ctx_wrong": 1, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 14, "variant": "JCI123", "conflicts": 4, "sys_oriented": 12, "ctx_oriented": 6, "sys_wrong": 4, "ctx_wrong": 3, "missing_adjacency": 6, "extra_adjacency": 2}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 14, "variant": "aware", "conflicts": 2, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 4, "ctx_wrong": 1, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 15, "variant": "FCI", "conflicts": 0, "sys_oriented": 21, "sys_wrong": 9, "missing_adjacency": 3}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 15, "variant": "JCI123", "conflicts": 2, "sys_oriented": 21, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 2, "missing_adjacency": 3, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 15, "variant": "aware", "conflicts": 0, "sys_oriented": 21, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 3}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 16, "variant": "FCI", "conflicts": 0, "sys_oriented": 16, "sys_wrong": 8, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 16, "variant": "JCI123", "conflicts": 2, "sys_oriented": 16, "ctx_oriented": 4, "sys_wrong": 8, "ctx_wrong": 2, "missing_adjacency": 5, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 16, "variant": "aware", "conflicts": 0, "sys_oriented": 16, "ctx_oriented": 2, "sys_wrong": 8, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 17, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 8, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 17, "variant": "JCI123", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 8, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 17, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 8, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 18, "variant": "FCI", "conflicts": 0, "sys_oriented": 23, "sys_wrong": 9, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 18, "variant": "JCI123", "conflicts": 2, "sys_oriented": 23, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 2, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 18, "variant": "aware", "conflicts": 0, "sys_oriented": 23, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 19, "variant": "FCI", "conflicts": 0, "sys_oriented": 14, "sys_wrong": 9, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 19, "variant": "JCI123", "conflicts": 2, "sys_oriented": 14, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 2, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 19, "variant": "aware", "conflicts": 0, "sys_oriented": 14, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 20, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "sys_wrong": 4, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 20, "variant": "JCI123", "conflicts": 2, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 4, "ctx_wrong": 2, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 20, "variant": "aware", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 2, "sys_wrong": 4, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 21, "variant": "FCI", "conflicts": 0, "sys_oriented": 24, "sys_wrong": 10, "missing_adjacency": 10}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 21, "variant": "JCI123", "conflicts": 2, "sys_oriented": 24, "ctx_oriented": 4, "sys_wrong": 10, "ctx_wrong": 2, "missing_adjacency": 10, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 21, "variant": "aware", "conflicts": 0, "sys_oriented": 24, "ctx_oriented": 2, "sys_wrong": 10, "missing_adjacency": 10}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 22, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "sys_wrong": 3, "missing_adjacency": 3}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 22, "variant": "JCI123", "conflicts": 3, "sys_oriented": 18, "ctx_oriented": 5, "sys_wrong": 3, "ctx_wrong": 3, "missing_adjacency": 3, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 22, "variant": "aware", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 3, "sys_wrong": 3, "missing_adjacency": 3}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 23, "variant": "FCI", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 1, "sys_wrong": 9, "ctx_wrong": 1, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 23, "variant": "JCI123", "conflicts": 2, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 8, "ctx_wrong": 2, "missing_adjacency": 9, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 23, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 2, "sys_wrong": 8, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 24, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 10, "missing_adjacency": 3}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 24, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 10, "ctx_wrong": 2, "missing_adjacency": 3, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 24, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 10, "missing_adjacency": 3}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 25, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "sys_wrong": 4, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 25, "variant": "JCI123", "conflicts": 2, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 4, "ctx_wrong": 2, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 25, "variant": "aware", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 2, "sys_wrong": 4, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 26, "variant": "FCI", "conflicts": 0, "sys_oriented": 14, "sys_wrong": 5, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 26, "variant": "JCI123", "conflicts": 2, "sys_oriented": 14, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 2, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 26, "variant": "aware", "conflicts": 0, "sys_oriented": 14, "ctx_oriented": 2, "sys_wrong": 5, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 27, "variant": "FCI", "conflicts": 0, "sys_oriented": 22, "sys_wrong": 14, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 27, "variant": "JCI123", "conflicts": 2, "sys_oriented": 22, "ctx_oriented": 4, "ctx_wrong": 2, "sys_wrong": 14, "missing_adjacency": 9, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 27, "variant": "aware", "conflicts": 0, "sys_oriented": 22, "ctx_oriented": 2, "sys_wrong": 14, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 28, "variant": "FCI", "conflicts": 0, "sys_oriented": 19, "sys_wrong": 7, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 28, "variant": "JCI123", "conflicts": 2, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 2, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 28, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 2, "sys_wrong": 7, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 29, "variant": "FCI", "conflicts": 0, "sys_oriented": 16, "sys_wrong": 10, "missing_adjacency": 12}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 29, "variant": "JCI123", "conflicts": 2, "sys_oriented": 16, "ctx_oriented": 4, "sys_wrong": 10, "ctx_wrong": 2, "missing_adjacency": 12, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 29, "variant": "aware", "conflicts": 0, "sys_oriented": 16, "ctx_oriented": 2, "sys_wrong": 10, "missing_adjacency": 12}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 30, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 4, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 30, "variant": "JCI123", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 6, "sys_wrong": 5, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 30, "variant": "aware", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 5, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 31, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 7, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 31, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 2, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 31, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 7, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 32, "variant": "FCI", "conflicts": 0, "sys_oriented": 21, "sys_wrong": 12, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 32, "variant": "JCI123", "conflicts": 2, "sys_oriented": 21, "ctx_oriented": 4, "sys_wrong": 12, "ctx_wrong": 2, "missing_adjacency": 8, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 32, "variant": "aware", "conflicts": 0, "sys_oriented": 21, "ctx_oriented": 2, "sys_wrong": 12, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 33, "variant": "FCI", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 2, "sys_wrong": 4, "ctx_wrong": 2, "missing_adjacency": 2}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 33, "variant": "JCI123", "conflicts": 3, "sys_oriented": 17, "ctx_oriented": 5, "sys_wrong": 4, "ctx_wrong": 3, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 33, "variant": "aware", "conflicts": 2, "sys_oriented": 17, "ctx_oriented": 3, "sys_wrong": 4, "ctx_wrong": 2, "missing_adjacency": 2}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 34, "variant": "FCI", "conflicts": 0, "sys_oriented": 24, "sys_wrong": 8, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 34, "variant": "JCI123", "conflicts": 2, "sys_oriented": 24, "ctx_oriented": 4, "sys_wrong": 8, "ctx_wrong": 2, "missing_adjacency": 5, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 34, "variant": "aware", "conflicts": 0, "sys_oriented": 24, "ctx_oriented": 2, "sys_wrong": 8, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 35, "variant": "FCI", "conflicts": 0, "sys_oriented": 13, "sys_wrong": 5, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 35, "variant": "JCI123", "conflicts": 2, "sys_oriented": 13, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 2, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 35, "variant": "aware", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 2, "sys_wrong": 5, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 36, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 9, "missing_adjacency": 10}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 36, "variant": "JCI123", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 9, "missing_adjacency": 10, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 36, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 10}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 37, "variant": "FCI", "conflicts": 0, "sys_oriented": 22, "sys_wrong": 9, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 37, "variant": "JCI123", "conflicts": 2, "sys_oriented": 22, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 2, "missing_adjacency": 5, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 37, "variant": "aware", "conflicts": 0, "sys_oriented": 22, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 38, "variant": "FCI", "conflicts": 0, "sys_oriented": 16, "sys_wrong": 6, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 38, "variant": "JCI123", "conflicts": 2, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 6, "ctx_wrong": 2, "missing_adjacency": 8, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 38, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 2, "sys_wrong": 6, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 39, "variant": "FCI", "conflicts": 0, "sys_oriented": 22, "sys_wrong": 15, "missing_adjacency": 15}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 39, "variant": "JCI123", "conflicts": 2, "sys_oriented": 22, "ctx_oriented": 4, "sys_wrong": 15, "ctx_wrong": 2, "missing_adjacency": 15, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "none", "kind": "tanh", "n": 10000, "k": 39, "variant": "aware", "conflicts": 0, "sys_oriented": 22, "ctx_oriented": 2, "sys_wrong": 15, "missing_adjacency": 15}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 0, "variant": "FCI", "conflicts": 0, "sys_oriented": 17, "sys_wrong": 16, "missing_adjacency": 18}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 0, "variant": "JCI123", "conflicts": 2, "sys_oriented": 17, "ctx_oriented": 4, "sys_wrong": 16, "ctx_wrong": 4, "missing_adjacency": 17}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 0, "variant": "aware", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 2, "sys_wrong": 16, "missing_adjacency": 18}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 1, "variant": "FCI", "conflicts": 0, "sys_oriented": 25, "sys_wrong": 22, "missing_adjacency": 22}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 1, "variant": "JCI123", "conflicts": 2, "sys_oriented": 25, "ctx_oriented": 4, "sys_wrong": 22, "ctx_wrong": 4, "missing_adjacency": 21}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 1, "variant": "aware", "conflicts": 0, "sys_oriented": 25, "ctx_oriented": 2, "sys_wrong": 22, "missing_adjacency": 22}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 2, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "sys_wrong": 15, "missing_adjacency": 18}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 2, "variant": "JCI123", "conflicts": 1, "sys_oriented": 18, "ctx_oriented": 3, "sys_wrong": 15, "ctx_wrong": 3, "missing_adjacency": 17}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 2, "variant": "aware", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 1, "sys_wrong": 15, "missing_adjacency": 18}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 3, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "sys_wrong": 11, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 3, "variant": "JCI123", "conflicts": 2, "sys_oriented": 18, "ctx_oriented": 4, "sys_wrong": 11, "ctx_wrong": 3, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 3, "variant": "aware", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 2, "sys_wrong": 11, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 4, "variant": "FCI", "conflicts": 0, "sys_oriented": 19, "sys_wrong": 13, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 4, "variant": "JCI123", "conflicts": 2, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 3, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 4, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 2, "sys_wrong": 13, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 5, "variant": "FCI", "conflicts": 0, "sys_oriented": 8, "sys_wrong": 8, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 5, "variant": "JCI123", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 4, "sys_wrong": 8, "ctx_wrong": 2, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 5, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2, "sys_wrong": 8, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 6, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 19, "missing_adjacency": 14}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 6, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 19, "ctx_wrong": 4, "missing_adjacency": 14, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 6, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 19, "missing_adjacency": 14}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 7, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "sys_wrong": 13, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 7, "variant": "JCI123", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 2, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 7, "variant": "aware", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 2, "sys_wrong": 13, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 8, "variant": "FCI", "conflicts": 0, "sys_oriented": 22, "sys_wrong": 15, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 8, "variant": "JCI123", "conflicts": 2, "sys_oriented": 22, "ctx_oriented": 4, "sys_wrong": 15, "ctx_wrong": 4, "missing_adjacency": 5, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 8, "variant": "aware", "conflicts": 0, "sys_oriented": 22, "ctx_oriented": 2, "sys_wrong": 15, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 9, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 19, "missing_adjacency": 13}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 9, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 19, "ctx_wrong": 4, "missing_adjacency": 13, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 9, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 19, "missing_adjacency": 13}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 10, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 20, "missing_adjacency": 24}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 10, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 20, "ctx_wrong": 4, "missing_adjacency": 23}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 10, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 20, "missing_adjacency": 24}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 11, "variant": "FCI", "conflicts": 0, "sys_oriented": 15, "sys_wrong": 12, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 11, "variant": "JCI123", "conflicts": 2, "sys_oriented": 15, "ctx_oriented": 4, "sys_wrong": 12, "ctx_wrong": 4, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 11, "variant": "aware", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 2, "sys_wrong": 12, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 12, "variant": "FCI", "conflicts": 0, "sys_oriented": 16, "sys_wrong": 15, "missing_adjacency": 14}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 12, "variant": "JCI123", "conflicts": 2, "sys_oriented": 16, "ctx_oriented": 4, "sys_wrong": 15, "ctx_wrong": 4, "missing_adjacency": 14, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 12, "variant": "aware", "conflicts": 0, "sys_oriented": 16, "ctx_oriented": 2, "sys_wrong": 15, "missing_adjacency": 14}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 13, "variant": "FCI", "conflicts": 0, "sys_oriented": 15, "sys_wrong": 10, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 13, "variant": "JCI123", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 4, "sys_wrong": 10, "ctx_wrong": 2, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 13, "variant": "aware", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 2, "sys_wrong": 10, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 14, "variant": "FCI", "conflicts": 0, "sys_oriented": 17, "sys_wrong": 12, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 14, "variant": "JCI123", "conflicts": 2, "sys_oriented": 17, "ctx_oriented": 4, "sys_wrong": 12, "ctx_wrong": 4, "missing_adjacency": 7, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 14, "variant": "aware", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 2, "sys_wrong": 12, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 15, "variant": "FCI", "conflicts": 0, "sys_oriented": 16, "sys_wrong": 13, "missing_adjacency": 10}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 15, "variant": "JCI123", "conflicts": 2, "sys_oriented": 16, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 4, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 15, "variant": "aware", "conflicts": 0, "sys_oriented": 16, "ctx_oriented": 2, "sys_wrong": 13, "missing_adjacency": 10}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 16, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "sys_wrong": 15, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 16, "variant": "JCI123", "conflicts": 1, "sys_oriented": 18, "ctx_oriented": 3, "sys_wrong": 15, "ctx_wrong": 3, "missing_adjacency": 9, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 16, "variant": "aware", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 1, "sys_wrong": 15, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 17, "variant": "FCI", "conflicts": 0, "sys_oriented": 22, "sys_wrong": 19, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 17, "variant": "JCI123", "conflicts": 2, "sys_oriented": 22, "ctx_oriented": 4, "sys_wrong": 19, "ctx_wrong": 4, "missing_adjacency": 9, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 17, "variant": "aware", "conflicts": 0, "sys_oriented": 22, "ctx_oriented": 2, "sys_wrong": 19, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 18, "variant": "FCI", "conflicts": 0, "sys_oriented": 6, "sys_wrong": 5, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 18, "variant": "JCI123", "conflicts": 2, "sys_oriented": 10, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 4, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 18, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2, "sys_wrong": 5, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 19, "variant": "FCI", "conflicts": 0, "sys_oriented": 17, "sys_wrong": 11, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 19, "variant": "JCI123", "conflicts": 2, "sys_oriented": 17, "ctx_oriented": 4, "sys_wrong": 11, "ctx_wrong": 3, "missing_adjacency": 5, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 19, "variant": "aware", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 2, "sys_wrong": 11, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 20, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "sys_wrong": 10, "missing_adjacency": 13}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 20, "variant": "JCI123", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 10, "ctx_wrong": 2, "missing_adjacency": 12}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 20, "variant": "aware", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 2, "sys_wrong": 10, "missing_adjacency": 13}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 21, "variant": "FCI", "conflicts": 0, "sys_oriented": 16, "sys_wrong": 15, "missing_adjacency": 14}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 21, "variant": "JCI123", "conflicts": 2, "sys_oriented": 16, "ctx_oriented": 4, "sys_wrong": 15, "ctx_wrong": 4, "missing_adjacency": 13}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 21, "variant": "aware", "conflicts": 0, "sys_oriented": 16, "ctx_oriented": 2, "sys_wrong": 15, "missing_adjacency": 14}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 22, "variant": "FCI", "conflicts": 0, "sys_oriented": 8, "sys_wrong": 4, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 22, "variant": "JCI123", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 4, "sys_wrong": 4, "ctx_wrong": 2, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 22, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2, "sys_wrong": 4, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 23, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "sys_wrong": 16, "missing_adjacency": 23}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 23, "variant": "JCI123", "conflicts": 2, "sys_oriented": 18, "ctx_oriented": 4, "sys_wrong": 16, "ctx_wrong": 4, "missing_adjacency": 22}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 23, "variant": "aware", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 2, "sys_wrong": 16, "missing_adjacency": 23}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 24, "variant": "FCI", "conflicts": 0, "sys_oriented": 6, "sys_wrong": 6, "missing_adjacency": 10}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 24, "variant": "JCI123", "conflicts": 0, "sys_oriented": 6, "ctx_oriented": 4, "sys_wrong": 6, "ctx_wrong": 2, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 24, "variant": "aware", "conflicts": 0, "sys_oriented": 6, "ctx_oriented": 2, "sys_wrong": 6, "missing_adjacency": 10}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 25, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "sys_wrong": 12, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 25, "variant": "JCI123", "conflicts": 2, "sys_oriented": 18, "ctx_oriented": 4, "sys_wrong": 12, "ctx_wrong": 3, "missing_adjacency": 5, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 25, "variant": "aware", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 2, "sys_wrong": 12, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 26, "variant": "FCI", "conflicts": 0, "sys_oriented": 14, "ctx_oriented": 2, "sys_wrong": 12, "ctx_wrong": 2, "missing_adjacency": 8, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 26, "variant": "JCI123", "conflicts": 3, "sys_oriented": 15, "ctx_oriented": 5, "sys_wrong": 12, "ctx_wrong": 5, "missing_adjacency": 7, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 26, "variant": "aware", "conflicts": 2, "sys_oriented": 15, "ctx_oriented": 3, "sys_wrong": 12, "ctx_wrong": 2, "missing_adjacency": 8, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 27, "variant": "FCI", "conflicts": 0, "sys_oriented": 22, "sys_wrong": 15, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 27, "variant": "JCI123", "conflicts": 2, "sys_oriented": 22, "ctx_oriented": 4, "sys_wrong": 15, "ctx_wrong": 4, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 27, "variant": "aware", "conflicts": 0, "sys_oriented": 22, "ctx_oriented": 2, "sys_wrong": 15, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 28, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "sys_wrong": 10, "missing_adjacency": 20}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 28, "variant": "JCI123", "conflicts": 1, "sys_oriented": 12, "ctx_oriented": 3, "sys_wrong": 10, "ctx_wrong": 3, "missing_adjacency": 19}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 28, "variant": "aware", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 1, "sys_wrong": 10, "missing_adjacency": 20}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 29, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 13, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 29, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 4, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 29, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 13, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 30, "variant": "FCI", "conflicts": 0, "sys_oriented": 17, "sys_wrong": 16, "missing_adjacency": 20}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 30, "variant": "JCI123", "conflicts": 2, "sys_oriented": 17, "ctx_oriented": 4, "sys_wrong": 16, "ctx_wrong": 4, "missing_adjacency": 19}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 30, "variant": "aware", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 2, "sys_wrong": 16, "missing_adjacency": 20}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 31, "variant": "FCI", "conflicts": 0, "sys_oriented": 11, "sys_wrong": 9, "missing_adjacency": 3}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 31, "variant": "JCI123", "conflicts": 2, "sys_oriented": 11, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 4, "missing_adjacency": 3, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 31, "variant": "aware", "conflicts": 0, "sys_oriented": 11, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 3}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 32, "variant": "FCI", "conflicts": 0, "sys_oriented": 15, "sys_wrong": 15, "missing_adjacency": 18}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 32, "variant": "JCI123", "conflicts": 2, "sys_oriented": 15, "ctx_oriented": 4, "sys_wrong": 15, "ctx_wrong": 4, "missing_adjacency": 17}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 32, "variant": "aware", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 2, "sys_wrong": 15, "missing_adjacency": 18}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 33, "variant": "FCI", "conflicts": 0, "sys_oriented": 9, "ctx_oriented": 2, "sys_wrong": 5, "ctx_wrong": 2, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 33, "variant": "JCI123", "conflicts": 2, "sys_oriented": 9, "ctx_oriented": 5, "sys_wrong": 5, "ctx_wrong": 4, "missing_adjacency": 5, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 33, "variant": "aware", "conflicts": 2, "sys_oriented": 9, "ctx_oriented": 3, "sys_wrong": 5, "ctx_wrong": 2, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 34, "variant": "FCI", "conflicts": 0, "sys_oriented": 25, "sys_wrong": 23, "missing_adjacency": 21}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 34, "variant": "JCI123", "conflicts": 2, "sys_oriented": 25, "ctx_oriented": 4, "sys_wrong": 23, "ctx_wrong": 4, "missing_adjacency": 20}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 34, "variant": "aware", "conflicts": 0, "sys_oriented": 25, "ctx_oriented": 2, "sys_wrong": 23, "missing_adjacency": 21}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 35, "variant": "FCI", "conflicts": 0, "sys_oriented": 11, "sys_wrong": 9, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 35, "variant": "JCI123", "conflicts": 2, "sys_oriented": 11, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 4, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 35, "variant": "aware", "conflicts": 0, "sys_oriented": 11, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 36, "variant": "FCI", "conflicts": 0, "sys_oriented": 13, "sys_wrong": 13, "missing_adjacency": 13}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 36, "variant": "JCI123", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 2, "missing_adjacency": 12}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 36, "variant": "aware", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 2, "sys_wrong": 13, "missing_adjacency": 13}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 37, "variant": "FCI", "conflicts": 0, "sys_oriented": 10, "sys_wrong": 8, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 37, "variant": "JCI123", "conflicts": 2, "sys_oriented": 10, "ctx_oriented": 4, "sys_wrong": 8, "ctx_wrong": 4, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 37, "variant": "aware", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 2, "sys_wrong": 8, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 38, "variant": "FCI", "conflicts": 0, "sys_oriented": 13, "sys_wrong": 11, "missing_adjacency": 11}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 38, "variant": "JCI123", "conflicts": 2, "sys_oriented": 13, "ctx_oriented": 4, "sys_wrong": 11, "ctx_wrong": 4, "missing_adjacency": 10}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 38, "variant": "aware", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 2, "sys_wrong": 11, "missing_adjacency": 11}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 39, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 9, "missing_adjacency": 2}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 39, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 3, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 2000, "k": 39, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 2}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 0, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 18, "missing_adjacency": 18}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 0, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 18, "ctx_wrong": 4, "missing_adjacency": 17}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 0, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 18, "missing_adjacency": 18}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 1, "variant": "FCI", "conflicts": 0, "sys_oriented": 28, "sys_wrong": 25, "missing_adjacency": 21}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 1, "variant": "JCI123", "conflicts": 2, "sys_oriented": 28, "ctx_oriented": 4, "sys_wrong": 25, "ctx_wrong": 4, "missing_adjacency": 20}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 1, "variant": "aware", "conflicts": 0, "sys_oriented": 28, "ctx_oriented": 2, "sys_wrong": 25, "missing_adjacency": 21}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 2, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "sys_wrong": 14, "missing_adjacency": 18, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 2, "variant": "JCI123", "conflicts": 1, "sys_oriented": 19, "ctx_oriented": 5, "sys_wrong": 14, "ctx_wrong": 3, "missing_adjacency": 17, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 2, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 3, "sys_wrong": 14, "missing_adjacency": 18, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 3, "variant": "FCI", "conflicts": 0, "sys_oriented": 11, "sys_wrong": 5, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 3, "variant": "JCI123", "conflicts": 2, "sys_oriented": 11, "ctx_oriented": 4, "ctx_wrong": 3, "sys_wrong": 5, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 3, "variant": "aware", "conflicts": 0, "sys_oriented": 11, "ctx_oriented": 2, "sys_wrong": 5, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 4, "variant": "FCI", "conflicts": 0, "sys_oriented": 22, "ctx_oriented": 2, "sys_wrong": 14, "ctx_wrong": 2, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 4, "variant": "JCI123", "conflicts": 3, "sys_oriented": 22, "ctx_oriented": 5, "sys_wrong": 14, "ctx_wrong": 4, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 4, "variant": "aware", "conflicts": 2, "sys_oriented": 22, "ctx_oriented": 3, "sys_wrong": 14, "ctx_wrong": 2, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 5, "variant": "FCI", "conflicts": 0, "sys_oriented": 13, "sys_wrong": 10, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 5, "variant": "JCI123", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 4, "sys_wrong": 10, "ctx_wrong": 2, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 5, "variant": "aware", "conflicts": 0, "sys_oriented": 13, "ctx_oriented": 2, "sys_wrong": 10, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 6, "variant": "FCI", "conflicts": 0, "sys_oriented": 19, "sys_wrong": 16, "missing_adjacency": 13}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 6, "variant": "JCI123", "conflicts": 2, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 16, "ctx_wrong": 4, "missing_adjacency": 13, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 6, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 2, "sys_wrong": 16, "missing_adjacency": 13}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 7, "variant": "FCI", "conflicts": 0, "sys_oriented": 19, "sys_wrong": 12, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 7, "variant": "JCI123", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 12, "ctx_wrong": 2, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 7, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 2, "sys_wrong": 12, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 8, "variant": "FCI", "conflicts": 0, "sys_oriented": 19, "sys_wrong": 12, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 8, "variant": "JCI123", "conflicts": 2, "sys_oriented": 22, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 4, "missing_adjacency": 5, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 8, "variant": "aware", "conflicts": 0, "sys_oriented": 21, "ctx_oriented": 2, "sys_wrong": 12, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 9, "variant": "FCI", "conflicts": 0, "sys_oriented": 27, "ctx_oriented": 2, "sys_wrong": 24, "ctx_wrong": 2, "missing_adjacency": 10}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 9, "variant": "JCI123", "conflicts": 3, "sys_oriented": 27, "ctx_oriented": 5, "sys_wrong": 24, "ctx_wrong": 5, "missing_adjacency": 10, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 9, "variant": "aware", "conflicts": 2, "sys_oriented": 27, "ctx_oriented": 3, "sys_wrong": 24, "ctx_wrong": 2, "missing_adjacency": 10}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 10, "variant": "FCI", "conflicts": 0, "sys_oriented": 24, "sys_wrong": 20, "missing_adjacency": 22}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 10, "variant": "JCI123", "conflicts": 2, "sys_oriented": 24, "ctx_oriented": 4, "sys_wrong": 20, "ctx_wrong": 4, "missing_adjacency": 21}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 10, "variant": "aware", "conflicts": 0, "sys_oriented": 24, "ctx_oriented": 2, "sys_wrong": 20, "missing_adjacency": 22}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 11, "variant": "FCI", "conflicts": 0, "sys_oriented": 18, "sys_wrong": 13, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 11, "variant": "JCI123", "conflicts": 2, "sys_oriented": 18, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 4, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 11, "variant": "aware", "conflicts": 0, "sys_oriented": 18, "ctx_oriented": 2, "sys_wrong": 13, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 12, "variant": "FCI", "conflicts": 0, "sys_oriented": 16, "sys_wrong": 15, "missing_adjacency": 14}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 12, "variant": "JCI123", "conflicts": 2, "sys_oriented": 16, "ctx_oriented": 4, "sys_wrong": 15, "ctx_wrong": 4, "missing_adjacency": 14, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 12, "variant": "aware", "conflicts": 0, "sys_oriented": 16, "ctx_oriented": 2, "sys_wrong": 15, "missing_adjacency": 14}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 13, "variant": "FCI", "conflicts": 0, "sys_oriented": 15, "sys_wrong": 10, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 13, "variant": "JCI123", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 4, "sys_wrong": 10, "ctx_wrong": 2, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 13, "variant": "aware", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 2, "sys_wrong": 10, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 14, "variant": "FCI", "conflicts": 0, "sys_oriented": 14, "sys_wrong": 8, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 14, "variant": "JCI123", "conflicts": 2, "sys_oriented": 17, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 4, "missing_adjacency": 7, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 14, "variant": "aware", "conflicts": 0, "sys_oriented": 16, "ctx_oriented": 2, "sys_wrong": 8, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 15, "variant": "FCI", "conflicts": 0, "sys_oriented": 16, "sys_wrong": 13, "missing_adjacency": 10}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 15, "variant": "JCI123", "conflicts": 2, "sys_oriented": 16, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 4, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 15, "variant": "aware", "conflicts": 0, "sys_oriented": 16, "ctx_oriented": 2, "sys_wrong": 13, "missing_adjacency": 10}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 16, "variant": "FCI", "conflicts": 0, "sys_oriented": 24, "ctx_oriented": 4, "sys_wrong": 18, "ctx_wrong": 4, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 16, "variant": "JCI123", "conflicts": 2, "sys_oriented": 24, "ctx_oriented": 4, "sys_wrong": 18, "ctx_wrong": 4, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 16, "variant": "aware", "conflicts": 2, "sys_oriented": 24, "ctx_oriented": 4, "sys_wrong": 18, "ctx_wrong": 4, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 17, "variant": "FCI", "conflicts": 0, "sys_oriented": 13, "sys_wrong": 12, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 17, "variant": "JCI123", "conflicts": 2, "sys_oriented": 22, "ctx_oriented": 4, "sys_wrong": 15, "ctx_wrong": 4, "missing_adjacency": 8, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 17, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 2, "sys_wrong": 12, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 18, "variant": "FCI", "conflicts": 0, "sys_oriented": 6, "sys_wrong": 5, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 18, "variant": "JCI123", "conflicts": 2, "sys_oriented": 10, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 4, "missing_adjacency": 6, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 18, "variant": "aware", "conflicts": 0, "sys_oriented": 8, "ctx_oriented": 2, "sys_wrong": 5, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 19, "variant": "FCI", "conflicts": 0, "sys_oriented": 16, "sys_wrong": 8, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 19, "variant": "JCI123", "conflicts": 2, "sys_oriented": 16, "ctx_oriented": 4, "sys_wrong": 8, "ctx_wrong": 3, "missing_adjacency": 5, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 19, "variant": "aware", "conflicts": 0, "sys_oriented": 16, "ctx_oriented": 2, "sys_wrong": 8, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 20, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "sys_wrong": 9, "missing_adjacency": 13}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 20, "variant": "JCI123", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 2, "missing_adjacency": 12}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 20, "variant": "aware", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 13}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 21, "variant": "FCI", "conflicts": 0, "sys_oriented": 19, "sys_wrong": 15, "missing_adjacency": 14}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 21, "variant": "JCI123", "conflicts": 2, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 15, "ctx_wrong": 4, "missing_adjacency": 13}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 21, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 2, "sys_wrong": 15, "missing_adjacency": 14}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 22, "variant": "FCI", "conflicts": 0, "sys_oriented": 10, "sys_wrong": 5, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 22, "variant": "JCI123", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 4, "sys_wrong": 5, "ctx_wrong": 2, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 22, "variant": "aware", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 2, "sys_wrong": 5, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 23, "variant": "FCI", "conflicts": 0, "sys_oriented": 29, "sys_wrong": 26, "missing_adjacency": 20}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 23, "variant": "JCI123", "conflicts": 2, "sys_oriented": 29, "ctx_oriented": 4, "sys_wrong": 26, "ctx_wrong": 4, "missing_adjacency": 19}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 23, "variant": "aware", "conflicts": 0, "sys_oriented": 29, "ctx_oriented": 2, "sys_wrong": 26, "missing_adjacency": 20}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 24, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 4, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 24, "variant": "JCI123", "conflicts": 4, "sys_oriented": 12, "ctx_oriented": 6, "sys_wrong": 9, "ctx_wrong": 6, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 24, "variant": "aware", "conflicts": 4, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 4, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 25, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 9, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 25, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 3, "missing_adjacency": 4, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 25, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 4}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 26, "variant": "FCI", "conflicts": 0, "sys_oriented": 16, "sys_wrong": 13, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 26, "variant": "JCI123", "conflicts": 2, "sys_oriented": 16, "ctx_oriented": 4, "sys_wrong": 13, "ctx_wrong": 4, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 26, "variant": "aware", "conflicts": 0, "sys_oriented": 16, "ctx_oriented": 2, "sys_wrong": 13, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 27, "variant": "FCI", "conflicts": 0, "sys_oriented": 24, "sys_wrong": 18, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 27, "variant": "JCI123", "conflicts": 3, "sys_oriented": 24, "ctx_oriented": 5, "sys_wrong": 18, "ctx_wrong": 5, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 27, "variant": "aware", "conflicts": 0, "sys_oriented": 24, "ctx_oriented": 3, "sys_wrong": 18, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 28, "variant": "FCI", "conflicts": 0, "sys_oriented": 15, "sys_wrong": 11, "missing_adjacency": 19}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 28, "variant": "JCI123", "conflicts": 2, "sys_oriented": 17, "ctx_oriented": 4, "sys_wrong": 12, "ctx_wrong": 4, "missing_adjacency": 18}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 28, "variant": "aware", "conflicts": 0, "sys_oriented": 16, "ctx_oriented": 2, "sys_wrong": 11, "missing_adjacency": 19}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 29, "variant": "FCI", "conflicts": 0, "sys_oriented": 22, "sys_wrong": 11, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 29, "variant": "JCI123", "conflicts": 2, "sys_oriented": 22, "ctx_oriented": 4, "sys_wrong": 11, "ctx_wrong": 4, "missing_adjacency": 7}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 29, "variant": "aware", "conflicts": 0, "sys_oriented": 22, "ctx_oriented": 2, "sys_wrong": 11, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 30, "variant": "FCI", "conflicts": 0, "sys_oriented": 19, "sys_wrong": 17, "missing_adjacency": 19}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 30, "variant": "JCI123", "conflicts": 2, "sys_oriented": 19, "ctx_oriented": 4, "sys_wrong": 17, "ctx_wrong": 4, "missing_adjacency": 18}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 30, "variant": "aware", "conflicts": 0, "sys_oriented": 19, "ctx_oriented": 2, "sys_wrong": 17, "missing_adjacency": 19}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 31, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "sys_wrong": 9, "missing_adjacency": 3}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 31, "variant": "JCI123", "conflicts": 2, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 9, "ctx_wrong": 4, "missing_adjacency": 3, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 31, "variant": "aware", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 2, "sys_wrong": 9, "missing_adjacency": 3}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 32, "variant": "FCI", "conflicts": 0, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 11, "ctx_wrong": 4, "missing_adjacency": 18}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 32, "variant": "JCI123", "conflicts": 2, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 11, "ctx_wrong": 4, "missing_adjacency": 18}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 32, "variant": "aware", "conflicts": 2, "sys_oriented": 12, "ctx_oriented": 4, "sys_wrong": 11, "ctx_wrong": 4, "missing_adjacency": 18}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 33, "variant": "FCI", "conflicts": 0, "sys_oriented": 7, "sys_wrong": 4, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 33, "variant": "JCI123", "conflicts": 0, "sys_oriented": 7, "ctx_oriented": 4, "sys_wrong": 4, "ctx_wrong": 2, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 33, "variant": "aware", "conflicts": 0, "sys_oriented": 7, "ctx_oriented": 2, "sys_wrong": 4, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 34, "variant": "FCI", "conflicts": 0, "sys_oriented": 25, "sys_wrong": 23, "missing_adjacency": 21}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 34, "variant": "JCI123", "conflicts": 2, "sys_oriented": 25, "ctx_oriented": 4, "sys_wrong": 23, "ctx_wrong": 4, "missing_adjacency": 20}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 34, "variant": "aware", "conflicts": 0, "sys_oriented": 25, "ctx_oriented": 2, "sys_wrong": 23, "missing_adjacency": 21}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 35, "variant": "FCI", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 2, "sys_wrong": 11, "ctx_wrong": 2, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 35, "variant": "JCI123", "conflicts": 4, "sys_oriented": 17, "ctx_oriented": 6, "sys_wrong": 11, "ctx_wrong": 6, "missing_adjacency": 5}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 35, "variant": "aware", "conflicts": 0, "sys_oriented": 17, "ctx_oriented": 4, "sys_wrong": 11, "missing_adjacency": 6}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 36, "variant": "FCI", "conflicts": 0, "sys_oriented": 10, "sys_wrong": 10, "missing_adjacency": 13}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 36, "variant": "JCI123", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 4, "sys_wrong": 10, "ctx_wrong": 2, "missing_adjacency": 12}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 36, "variant": "aware", "conflicts": 0, "sys_oriented": 10, "ctx_oriented": 2, "sys_wrong": 10, "missing_adjacency": 13}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 37, "variant": "FCI", "conflicts": 0, "sys_oriented": 15, "sys_wrong": 7, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 37, "variant": "JCI123", "conflicts": 2, "sys_oriented": 15, "ctx_oriented": 4, "sys_wrong": 7, "ctx_wrong": 4, "missing_adjacency": 8}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 37, "variant": "aware", "conflicts": 0, "sys_oriented": 15, "ctx_oriented": 2, "sys_wrong": 7, "missing_adjacency": 9}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 38, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 3, "sys_wrong": 18, "ctx_wrong": 3, "missing_adjacency": 9, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 38, "variant": "JCI123", "conflicts": 4, "sys_oriented": 20, "ctx_oriented": 6, "sys_wrong": 18, "ctx_wrong": 6, "missing_adjacency": 8, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 38, "variant": "aware", "conflicts": 3, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 18, "ctx_wrong": 3, "missing_adjacency": 9, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 39, "variant": "FCI", "conflicts": 0, "sys_oriented": 20, "sys_wrong": 10, "missing_adjacency": 2}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 39, "variant": "JCI123", "conflicts": 2, "sys_oriented": 20, "ctx_oriented": 4, "sys_wrong": 10, "ctx_wrong": 3, "missing_adjacency": 2, "extra_adjacency": 1}
+{"cycles": "c3", "selection": "downstream", "kind": "tanh", "n": 10000, "k": 39, "variant": "aware", "conflicts": 0, "sys_oriented": 20, "ctx_oriented": 2, "sys_wrong": 10, "missing_adjacency": 2}

@@ -1,6 +1,6 @@
 """Two-sided completeness probe on 5-node graphs (see the equivalence module).
 
-Run from the repository root: python reference/equivalence_probe.py
+Run from the repository root: python experiments/equivalence_probe.py
 Writes results/equivalence_n5.jsonl, one line per graph.
 """
 import sys, time, collections, json

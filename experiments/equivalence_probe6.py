@@ -1,6 +1,6 @@
 """Completeness probe on six-node graphs, split across worker processes.
 
-Run from the repository root: python reference/equivalence_probe6.py PART NPARTS
+Run from the repository root: python experiments/equivalence_probe6.py PART NPARTS
 Writes results/equivalence_n6_partPART.jsonl, one line per graph, resuming if the file exists.
 """
 import json, sys, time

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+type: software
+title: "sigmasim"
+version: "1.0"
+authors:
+  - family-names: "Ballard"
+    given-names: "Violet F."
+    affiliation: "San Francisco State University"
+abstract: >-
+  Python package for studying the FCI and FCI-JCI causal discovery algorithms
+  when feedback loops and selection bias occur together. It includes an exact
+  sigma-separation oracle, true sigma-MAGs for generated graphs, simulated data
+  from cyclic structural causal models, and an audit of how one correct or one
+  wrong background assumption changes FCI's output. The repository also holds
+  the experiment scripts, notebooks, and result files for the accompanying paper.
+keywords:
+  - causal discovery
+  - FCI
+  - Joint Causal Inference
+  - feedback loops
+  - cyclic causal models
+  - selection bias
+  - sigma-separation
+  - QuantCrit
+license: MIT
+repository-code: "https://github.com/violetballard/sigmasim"

@@ -2,7 +2,7 @@
 
 A clash is a rule asking to change a mark that is already set. Counts each audit run's clashes beyond
 those of the correct-background run on the same graph.
-Run from the repository root, after reference/assumption_audit.py: python reference/clash_check.py
+Run from the repository root, after experiments/assumption_audit.py: python experiments/clash_check.py
 Reads results/assume_{oracle,data}_part*.jsonl, writes results/clash_check.json.
 """
 import glob, json
