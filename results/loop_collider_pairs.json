@@ -1,0 +1,27 @@
+{
+ "pairs": 960,
+ "before": {
+  "unshielded_triples": 13.09,
+  "colliders": 4.59,
+  "circle_percent": 49.2
+ },
+ "after": {
+  "unshielded_triples": 7.16,
+  "colliders": 1.96,
+  "circle_percent": 87.0
+ },
+ "by_collider_change": {
+  "fewer": {
+   "graphs": 699,
+   "mean_rise_in_circle_share": 44.3
+  },
+  "same": {
+   "graphs": 171,
+   "mean_rise_in_circle_share": 4.5
+  },
+  "more": {
+   "graphs": 90,
+   "mean_rise_in_circle_share": 20.2
+  }
+ }
+}

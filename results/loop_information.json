@@ -1,0 +1,840 @@
+{
+ "rows": 10000,
+ "settings": 56,
+ "within_bound": 56,
+ "ideal_80_rcot_10": 13,
+ "max_rcot_in_those": 0.05,
+ "ideal_below_half": 15,
+ "equal_gain": [
+  {
+   "kind": "sin",
+   "weights": [
+    0.707,
+    0.707
+   ],
+   "information": 0.012338982220201222
+  },
+  {
+   "kind": "sin",
+   "weights": [
+    0.95,
+    0.526
+   ],
+   "information": 0.011900028492744923
+  },
+  {
+   "kind": "sin",
+   "weights": [
+    0.794,
+    0.794,
+    0.794
+   ],
+   "information": 0.006812888245716046
+  },
+  {
+   "kind": "sin",
+   "weights": [
+    0.95,
+    0.95,
+    0.554
+   ],
+   "information": 0.005844915186656552
+  },
+  {
+   "kind": "sin",
+   "weights": [
+    0.841,
+    0.841,
+    0.841,
+    0.841
+   ],
+   "information": 0.003784488473265877
+  },
+  {
+   "kind": "sin",
+   "weights": [
+    0.871,
+    0.871,
+    0.871,
+    0.871,
+    0.871
+   ],
+   "information": 0.0020769861937571083
+  },
+  {
+   "kind": "tanh",
+   "weights": [
+    0.707,
+    0.707
+   ],
+   "information": 0.0020954398922582557
+  },
+  {
+   "kind": "tanh",
+   "weights": [
+    0.95,
+    0.526
+   ],
+   "information": 0.002008838807989938
+  },
+  {
+   "kind": "tanh",
+   "weights": [
+    0.794,
+    0.794,
+    0.794
+   ],
+   "information": 0.0008696061408567921
+  },
+  {
+   "kind": "tanh",
+   "weights": [
+    0.95,
+    0.95,
+    0.554
+   ],
+   "information": 0.0007500066192800556
+  },
+  {
+   "kind": "tanh",
+   "weights": [
+    0.841,
+    0.841,
+    0.841,
+    0.841
+   ],
+   "information": 0.0003804069115963799
+  },
+  {
+   "kind": "tanh",
+   "weights": [
+    0.871,
+    0.871,
+    0.871,
+    0.871,
+    0.871
+   ],
+   "information": 0.00015765906247405625
+  }
+ ],
+ "power_checks": [
+  {
+   "kind": "sin",
+   "weights": [
+    0.9,
+    0.9,
+    0.9,
+    0.9
+   ],
+   "approx_power": 1.0,
+   "simulated_power": 1.0
+  },
+  {
+   "kind": "sin",
+   "weights": [
+    0.9,
+    0.9,
+    0.9,
+    0.9,
+    0.9
+   ],
+   "approx_power": 1.0,
+   "simulated_power": 1.0
+  },
+  {
+   "kind": "sin",
+   "weights": [
+    0.9,
+    0.1
+   ],
+   "approx_power": 0.473,
+   "simulated_power": 0.6
+  },
+  {
+   "kind": "tanh",
+   "weights": [
+    0.7,
+    0.7,
+    0.7,
+    0.7,
+    0.7
+   ],
+   "approx_power": 0.053,
+   "simulated_power": 0.03
+  }
+ ],
+ "by_setting": [
+  {
+   "kind": "tanh",
+   "length": 2,
+   "weight": 0.9,
+   "weak": 0.1,
+   "gain": 0.09,
+   "information": 4.0282920564126635e-05,
+   "bound": 0.008132983230188991,
+   "ideal_power": 0.0765,
+   "rcot": 0.0,
+   "fisherz": 0.0
+  },
+  {
+   "kind": "tanh",
+   "length": 2,
+   "weight": 0.9,
+   "weak": 0.5,
+   "gain": 0.45,
+   "information": 0.0015605643546849884,
+   "bound": 0.22627344432313742,
+   "ideal_power": 0.9994,
+   "rcot": 0.275,
+   "fisherz": 0.125
+  },
+  {
+   "kind": "sin",
+   "length": 2,
+   "weight": 0.9,
+   "weak": 0.1,
+   "gain": 0.09,
+   "information": 0.00025498558161188224,
+   "bound": 0.008132983230188991,
+   "ideal_power": 0.4729,
+   "rcot": 0.025,
+   "fisherz": 0.0
+  },
+  {
+   "kind": "sin",
+   "length": 2,
+   "weight": 0.9,
+   "weak": 0.5,
+   "gain": 0.45,
+   "information": 0.009284769123342914,
+   "bound": 0.22627344432313742,
+   "ideal_power": 1.0,
+   "rcot": 0.925,
+   "fisherz": 0.025
+  },
+  {
+   "kind": "tanh",
+   "length": 3,
+   "weight": 0.9,
+   "weak": 0.1,
+   "gain": 0.081,
+   "information": 1.403555210759969e-05,
+   "bound": 0.006582617969378817,
+   "ideal_power": 0.0362,
+   "rcot": 0.075,
+   "fisherz": 0.025
+  },
+  {
+   "kind": "tanh",
+   "length": 3,
+   "weight": 0.9,
+   "weak": 0.5,
+   "gain": 0.405,
+   "information": 0.00047618481953102306,
+   "bound": 0.17915657065079832,
+   "ideal_power": 0.7763,
+   "rcot": 0.05,
+   "fisherz": 0.025
+  },
+  {
+   "kind": "sin",
+   "length": 3,
+   "weight": 0.9,
+   "weak": 0.1,
+   "gain": 0.081,
+   "information": 0.00010982556310306831,
+   "bound": 0.006582617969378817,
+   "ideal_power": 0.1993,
+   "rcot": 0.0,
+   "fisherz": 0.025
+  },
+  {
+   "kind": "sin",
+   "length": 3,
+   "weight": 0.9,
+   "weak": 0.5,
+   "gain": 0.405,
+   "information": 0.003690993621190896,
+   "bound": 0.17915657065079832,
+   "ideal_power": 1.0,
+   "rcot": 0.2,
+   "fisherz": 0.025
+  },
+  {
+   "kind": "tanh",
+   "length": 2,
+   "weight": 0.5,
+   "weak": null,
+   "gain": 0.25,
+   "information": 0.0004114032545565823,
+   "bound": 0.06453852113757118,
+   "ideal_power": 0.7061,
+   "rcot": 0.1,
+   "fisherz": 0.025
+  },
+  {
+   "kind": "sin",
+   "length": 2,
+   "weight": 0.5,
+   "weak": null,
+   "gain": 0.25,
+   "information": 0.0023288423284881545,
+   "bound": 0.06453852113757118,
+   "ideal_power": 1.0,
+   "rcot": 0.55,
+   "fisherz": 0.025
+  },
+  {
+   "kind": "tanh",
+   "length": 2,
+   "weight": 0.7,
+   "weak": null,
+   "gain": 0.49,
+   "information": 0.0019941730137290202,
+   "bound": 0.2745684333063978,
+   "ideal_power": 1.0,
+   "rcot": 0.25,
+   "fisherz": 0.075
+  },
+  {
+   "kind": "sin",
+   "length": 2,
+   "weight": 0.7,
+   "weak": null,
+   "gain": 0.49,
+   "information": 0.01175184775187281,
+   "bound": 0.2745684333063978,
+   "ideal_power": 1.0,
+   "rcot": 1.0,
+   "fisherz": 0.075
+  },
+  {
+   "kind": "tanh",
+   "length": 2,
+   "weight": 0.8,
+   "weak": null,
+   "gain": 0.64,
+   "information": 0.003914589034091413,
+   "bound": 0.5269550056958746,
+   "ideal_power": 1.0,
+   "rcot": 0.575,
+   "fisherz": 0.15
+  },
+  {
+   "kind": "sin",
+   "length": 2,
+   "weight": 0.8,
+   "weak": null,
+   "gain": 0.64,
+   "information": 0.02245555862088846,
+   "bound": 0.5269550056958746,
+   "ideal_power": 1.0,
+   "rcot": 1.0,
+   "fisherz": 0.075
+  },
+  {
+   "kind": "tanh",
+   "length": 2,
+   "weight": 0.9,
+   "weak": null,
+   "gain": 0.81,
+   "information": 0.007539071375316383,
+   "bound": 1.0674043615439168,
+   "ideal_power": 1.0,
+   "rcot": 0.725,
+   "fisherz": 0.15
+  },
+  {
+   "kind": "sin",
+   "length": 2,
+   "weight": 0.9,
+   "weak": null,
+   "gain": 0.81,
+   "information": 0.04031711998611197,
+   "bound": 1.0674043615439168,
+   "ideal_power": 1.0,
+   "rcot": 1.0,
+   "fisherz": 0.1
+  },
+  {
+   "kind": "tanh",
+   "length": 2,
+   "weight": 0.95,
+   "weak": null,
+   "gain": 0.9025,
+   "information": 0.010636948890508384,
+   "bound": 1.6847340902246317,
+   "ideal_power": 1.0,
+   "rcot": 0.775,
+   "fisherz": 0.2
+  },
+  {
+   "kind": "sin",
+   "length": 2,
+   "weight": 0.95,
+   "weak": null,
+   "gain": 0.9025,
+   "information": 0.05359511918851214,
+   "bound": 1.6847340902246317,
+   "ideal_power": 1.0,
+   "rcot": 1.0,
+   "fisherz": 0.125
+  },
+  {
+   "kind": "tanh",
+   "length": 3,
+   "weight": 0.5,
+   "weak": null,
+   "gain": 0.125,
+   "information": 5.602248872313258e-05,
+   "bound": 0.015748356968139168,
+   "ideal_power": 0.1024,
+   "rcot": 0.0,
+   "fisherz": 0.0
+  },
+  {
+   "kind": "sin",
+   "length": 3,
+   "weight": 0.5,
+   "weak": null,
+   "gain": 0.125,
+   "information": 0.00038090834787633153,
+   "bound": 0.015748356968139168,
+   "ideal_power": 0.6678,
+   "rcot": 0.075,
+   "fisherz": 0.05
+  },
+  {
+   "kind": "tanh",
+   "length": 3,
+   "weight": 0.7,
+   "weak": null,
+   "gain": 0.343,
+   "information": 0.00040149429974625973,
+   "bound": 0.1251653429564259,
+   "ideal_power": 0.694,
+   "rcot": 0.05,
+   "fisherz": 0.025
+  },
+  {
+   "kind": "sin",
+   "length": 3,
+   "weight": 0.7,
+   "weak": null,
+   "gain": 0.343,
+   "information": 0.0031028257229191833,
+   "bound": 0.1251653429564259,
+   "ideal_power": 1.0,
+   "rcot": 0.3,
+   "fisherz": 0.075
+  },
+  {
+   "kind": "tanh",
+   "length": 3,
+   "weight": 0.8,
+   "weak": null,
+   "gain": 0.512,
+   "information": 0.0009146433647805035,
+   "bound": 0.3040065953716488,
+   "ideal_power": 0.9745,
+   "rcot": 0.05,
+   "fisherz": 0.0
+  },
+  {
+   "kind": "sin",
+   "length": 3,
+   "weight": 0.8,
+   "weak": null,
+   "gain": 0.512,
+   "information": 0.007162513370944402,
+   "bound": 0.3040065953716488,
+   "ideal_power": 1.0,
+   "rcot": 0.65,
+   "fisherz": 0.0
+  },
+  {
+   "kind": "tanh",
+   "length": 3,
+   "weight": 0.9,
+   "weak": null,
+   "gain": 0.729,
+   "information": 0.0020344218787604275,
+   "bound": 0.758093251401283,
+   "ideal_power": 1.0,
+   "rcot": 0.025,
+   "fisherz": 0.0
+  },
+  {
+   "kind": "sin",
+   "length": 3,
+   "weight": 0.9,
+   "weak": null,
+   "gain": 0.729,
+   "information": 0.015333000259002229,
+   "bound": 0.758093251401283,
+   "ideal_power": 1.0,
+   "rcot": 0.725,
+   "fisherz": 0.075
+  },
+  {
+   "kind": "tanh",
+   "length": 3,
+   "weight": 0.95,
+   "weak": null,
+   "gain": 0.8574,
+   "information": 0.003092839302467842,
+   "bound": 1.328372270205522,
+   "ideal_power": 1.0,
+   "rcot": 0.125,
+   "fisherz": 0.05
+  },
+  {
+   "kind": "sin",
+   "length": 3,
+   "weight": 0.95,
+   "weak": null,
+   "gain": 0.8574,
+   "information": 0.022156542518154056,
+   "bound": 1.328372270205522,
+   "ideal_power": 1.0,
+   "rcot": 0.825,
+   "fisherz": 0.05
+  },
+  {
+   "kind": "tanh",
+   "length": 4,
+   "weight": 0.5,
+   "weak": null,
+   "gain": 0.0625,
+   "information": 8.694126772241976e-06,
+   "bound": 0.003913899321136329,
+   "ideal_power": 0.0281,
+   "rcot": 0.0,
+   "fisherz": 0.0
+  },
+  {
+   "kind": "sin",
+   "length": 4,
+   "weight": 0.5,
+   "weak": null,
+   "gain": 0.0625,
+   "information": 6.709949447702065e-05,
+   "bound": 0.003913899321136329,
+   "ideal_power": 0.1214,
+   "rcot": 0.0,
+   "fisherz": 0.025
+  },
+  {
+   "kind": "tanh",
+   "length": 4,
+   "weight": 0.7,
+   "weak": null,
+   "gain": 0.2401,
+   "information": 9.631770608997081e-05,
+   "bound": 0.05937641177980817,
+   "ideal_power": 0.174,
+   "rcot": 0.05,
+   "fisherz": 0.05
+  },
+  {
+   "kind": "sin",
+   "length": 4,
+   "weight": 0.7,
+   "weak": null,
+   "gain": 0.2401,
+   "information": 0.0009085336826210309,
+   "bound": 0.05937641177980817,
+   "ideal_power": 0.9736,
+   "rcot": 0.05,
+   "fisherz": 0.025
+  },
+  {
+   "kind": "tanh",
+   "length": 4,
+   "weight": 0.8,
+   "weak": null,
+   "gain": 0.4096,
+   "information": 0.000258625550038303,
+   "bound": 0.18364902949609652,
+   "ideal_power": 0.4793,
+   "rcot": 0.0,
+   "fisherz": 0.025
+  },
+  {
+   "kind": "sin",
+   "length": 4,
+   "weight": 0.8,
+   "weak": null,
+   "gain": 0.4096,
+   "information": 0.0025567307067171966,
+   "bound": 0.18364902949609652,
+   "ideal_power": 1.0,
+   "rcot": 0.0,
+   "fisherz": 0.0
+  },
+  {
+   "kind": "tanh",
+   "length": 4,
+   "weight": 0.9,
+   "weak": null,
+   "gain": 0.6561,
+   "information": 0.0006631636269617883,
+   "bound": 0.5629389209306087,
+   "ideal_power": 0.9058,
+   "rcot": 0.025,
+   "fisherz": 0.0
+  },
+  {
+   "kind": "sin",
+   "length": 4,
+   "weight": 0.9,
+   "weak": null,
+   "gain": 0.6561,
+   "information": 0.006527025954533159,
+   "bound": 0.5629389209306087,
+   "ideal_power": 1.0,
+   "rcot": 0.05,
+   "fisherz": 0.025
+  },
+  {
+   "kind": "tanh",
+   "length": 4,
+   "weight": 0.95,
+   "weak": null,
+   "gain": 0.8145,
+   "information": 0.0010775994409255763,
+   "bound": 1.0889206980845132,
+   "ideal_power": 0.9897,
+   "rcot": 0.025,
+   "fisherz": 0.0
+  },
+  {
+   "kind": "sin",
+   "length": 4,
+   "weight": 0.95,
+   "weak": null,
+   "gain": 0.8145,
+   "information": 0.010235541374340346,
+   "bound": 1.0889206980845132,
+   "ideal_power": 1.0,
+   "rcot": 0.025,
+   "fisherz": 0.0
+  },
+  {
+   "kind": "tanh",
+   "length": 5,
+   "weight": 0.5,
+   "weak": null,
+   "gain": 0.0312,
+   "information": 1.5130129132187682e-06,
+   "bound": 0.0009770396478266127,
+   "ideal_power": 0.0157,
+   "rcot": 0.0,
+   "fisherz": 0.0
+  },
+  {
+   "kind": "sin",
+   "length": 5,
+   "weight": 0.5,
+   "weak": null,
+   "gain": 0.0312,
+   "information": 1.3227264029693891e-05,
+   "bound": 0.0009770396478266127,
+   "ideal_power": 0.035,
+   "rcot": 0.0,
+   "fisherz": 0.025
+  },
+  {
+   "kind": "tanh",
+   "length": 5,
+   "weight": 0.7,
+   "weak": null,
+   "gain": 0.1681,
+   "information": 2.551728814691142e-05,
+   "bound": 0.028654162198764665,
+   "ideal_power": 0.0535,
+   "rcot": 0.025,
+   "fisherz": 0.025
+  },
+  {
+   "kind": "sin",
+   "length": 5,
+   "weight": 0.7,
+   "weak": null,
+   "gain": 0.1681,
+   "information": 0.00029203886953264256,
+   "bound": 0.028654162198764665,
+   "ideal_power": 0.536,
+   "rcot": 0.025,
+   "fisherz": 0.025
+  },
+  {
+   "kind": "tanh",
+   "length": 5,
+   "weight": 0.8,
+   "weak": null,
+   "gain": 0.3277,
+   "information": 7.709894904966699e-05,
+   "bound": 0.1135878031631355,
+   "ideal_power": 0.1391,
+   "rcot": 0.0,
+   "fisherz": 0.0
+  },
+  {
+   "kind": "sin",
+   "length": 5,
+   "weight": 0.8,
+   "weak": null,
+   "gain": 0.3277,
+   "information": 0.0009690770676961,
+   "bound": 0.1135878031631355,
+   "ideal_power": 0.9811,
+   "rcot": 0.0,
+   "fisherz": 0.0
+  },
+  {
+   "kind": "tanh",
+   "length": 5,
+   "weight": 0.9,
+   "weak": null,
+   "gain": 0.5905,
+   "information": 0.00021123104763556673,
+   "bound": 0.42875181110648886,
+   "ideal_power": 0.3932,
+   "rcot": 0.0,
+   "fisherz": 0.05
+  },
+  {
+   "kind": "sin",
+   "length": 5,
+   "weight": 0.9,
+   "weak": null,
+   "gain": 0.5905,
+   "information": 0.0028188461267445236,
+   "bound": 0.42875181110648886,
+   "ideal_power": 1.0,
+   "rcot": 0.025,
+   "fisherz": 0.0
+  },
+  {
+   "kind": "tanh",
+   "length": 5,
+   "weight": 0.95,
+   "weak": null,
+   "gain": 0.7738,
+   "information": 0.0003502519327710566,
+   "bound": 0.9131380548829312,
+   "ideal_power": 0.6257,
+   "rcot": 0.05,
+   "fisherz": 0.0
+  },
+  {
+   "kind": "sin",
+   "length": 5,
+   "weight": 0.95,
+   "weak": null,
+   "gain": 0.7738,
+   "information": 0.004697674939475643,
+   "bound": 0.9131380548829312,
+   "ideal_power": 1.0,
+   "rcot": 0.0,
+   "fisherz": 0.0
+  },
+  {
+   "kind": "tanh",
+   "length": 2,
+   "weight": 0.9,
+   "weak": 0.3,
+   "gain": 0.27,
+   "information": 0.0004537430443566975,
+   "bound": 0.07569384436920029,
+   "ideal_power": 0.7537,
+   "rcot": 0.025,
+   "fisherz": 0.025
+  },
+  {
+   "kind": "tanh",
+   "length": 2,
+   "weight": 0.9,
+   "weak": 0.7,
+   "gain": 0.63,
+   "information": 0.003723940296353854,
+   "bound": 0.505672258525196,
+   "ideal_power": 1.0,
+   "rcot": 0.4,
+   "fisherz": 0.1
+  },
+  {
+   "kind": "sin",
+   "length": 2,
+   "weight": 0.9,
+   "weak": 0.3,
+   "gain": 0.27,
+   "information": 0.002748107928560324,
+   "bound": 0.07569384436920029,
+   "ideal_power": 1.0,
+   "rcot": 0.5,
+   "fisherz": 0.025
+  },
+  {
+   "kind": "sin",
+   "length": 2,
+   "weight": 0.9,
+   "weak": 0.7,
+   "gain": 0.63,
+   "information": 0.02141849933157579,
+   "bound": 0.505672258525196,
+   "ideal_power": 1.0,
+   "rcot": 1.0,
+   "fisherz": 0.025
+  },
+  {
+   "kind": "tanh",
+   "length": 3,
+   "weight": 0.9,
+   "weak": 0.3,
+   "gain": 0.243,
+   "information": 0.00014703921628308108,
+   "bound": 0.060864213016114235,
+   "ideal_power": 0.2704,
+   "rcot": 0.0,
+   "fisherz": 0.025
+  },
+  {
+   "kind": "tanh",
+   "length": 3,
+   "weight": 0.9,
+   "weak": 0.7,
+   "gain": 0.567,
+   "information": 0.0010762938703191489,
+   "bound": 0.3878545876057633,
+   "ideal_power": 0.9896,
+   "rcot": 0.0,
+   "fisherz": 0.05
+  },
+  {
+   "kind": "sin",
+   "length": 3,
+   "weight": 0.9,
+   "weak": 0.3,
+   "gain": 0.243,
+   "information": 0.001127285391714089,
+   "bound": 0.060864213016114235,
+   "ideal_power": 0.9923,
+   "rcot": 0.0,
+   "fisherz": 0.0
+  },
+  {
+   "kind": "sin",
+   "length": 3,
+   "weight": 0.9,
+   "weak": 0.7,
+   "gain": 0.567,
+   "information": 0.008326348757203257,
+   "bound": 0.3878545876057633,
+   "ideal_power": 1.0,
+   "rcot": 0.45,
+   "fisherz": 0.075
+  }
+ ]
+}

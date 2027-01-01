@@ -22,8 +22,8 @@ by the loop gain b d, which contraction keeps below 1. So these dependencies
 grow with loop gain and with the curvature of f, and fade on loops with a weak
 link. ``loop_gain`` reports the spectral radius of B on each loop.
 
-Linear cyclic models obey d-separation, which implies more independencies than
-sigma-separation, so they are not sigma-faithful. The tanh models are the main
+Linear cyclic models obey d-separation. Wherever that implies an independence
+that sigma-separation does not, they are not sigma-faithful. The tanh models are the main
 arm; the linear ones are a stress test.
 
 Edge strengths are drawn from ``strength`` with a random sign. ``weak_link``

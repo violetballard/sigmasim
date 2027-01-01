@@ -39,6 +39,7 @@ Notebook 04 also needs R with the `pcalg` and `jsonlite` packages.
 | `citests` | RCoT, a nonparametric conditional-independence test (Strobl, Zhang and Visweswaran, 2019) |
 | `finite` | FCI on simulated data with a statistical test, scored against the graph |
 | `loops` | How often a test detects the dependencies that only sigma-separation implies |
+| `loop_information` | How strong those dependencies are, their bound from the loop gain, and the power of a test that knows the model (derivation in [`docs/loop_gain_bound.md`](docs/loop_gain_bound.md)) |
 | `jci` | Context variables and background marks for Joint Causal Inference (Mooij, Magliacane and Claassen, 2020) |
 | `assumptions` | Adds one correct or one wrong background assertion to FCI and scores the effect |
 

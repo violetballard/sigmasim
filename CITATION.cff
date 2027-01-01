@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software or its results, please cite it as below."
 type: software
 title: "sigmasim"
-version: "1.0"
+version: "1.1"
+date-released: "2027-01-01"
 authors:
   - family-names: "Ballard"
     given-names: "Violet F."
@@ -24,5 +25,6 @@ keywords:
   - selection bias
   - sigma-separation
   - QuantCrit
+doi: 10.5281/zenodo.25852252
 license: MIT
 repository-code: "https://github.com/violetballard/sigmasim"
